@@ -1,0 +1,1307 @@
+[
+  [
+    "CIN0140",
+    "ALGORITMOS",
+    "01",
+    "CC / IA",
+    "Delano Oliveira",
+    "3M56 5M34",
+    60
+  ],
+  [
+    "CIN0140",
+    "ALGORITMOS",
+    "02",
+    "SI",
+    "Delano Oliveira",
+    "5T6 3N23 5N1",
+    60
+  ],
+  [
+    "CIN0009",
+    "ALGORITMOS E ESTRUTURAS DE DADOS",
+    "01",
+    "EC",
+    "Gustavo Carvalho",
+    "3M56 5M34",
+    60
+  ],
+  [
+    "CIN0189",
+    "ANÁLISE E PROJETO DE SISTEMAS DE INFORMAÇÃO",
+    "01",
+    "SI",
+    "Giordano Cabral",
+    "3T6 3N1 5N23",
+    60
+  ],
+  [
+    "CIN0043",
+    "APLICAÇÕES DE APRENDIZAGEM DE MÁQUINA",
+    "01",
+    "CC / EC / IA / SI",
+    "Francisco Carvalho",
+    "2M34 4M56",
+    60
+  ],
+  [
+    "CIN0043",
+    "APLICAÇÕES DE APRENDIZAGEM DE MÁQUINA",
+    "02",
+    "CC / EC / IA / SI",
+    "Leandro Almeida",
+    "2M34 4M56",
+    60
+  ],
+  [
+    "CIN0043",
+    "APLICAÇÕES DE APRENDIZAGEM DE MÁQUINA",
+    "03",
+    "CC / IA / SI",
+    "A Definir",
+    "5T6 3N23 5N1",
+    60
+  ],
+  [
+    "CIN0209",
+    "APRENDIZADO DE MÁQUINA 1",
+    "01",
+    "IA",
+    "Leandro Almeida",
+    "24T23",
+    60
+  ],
+  [
+    "CIN0212",
+    "APRENDIZADO DE MÁQUINA 2",
+    "01",
+    "IA",
+    "Paulo Neto",
+    "2T23 4T45",
+    60
+  ],
+  [
+    "CIN0144",
+    "APRENDIZADO DE MÁQUINA E CIÊNCIA DE DADOS",
+    "01",
+    "CC",
+    "Paulo Filho",
+    "2T45 3T23 5T2345",
+    60
+  ],
+  [
+    "CIN0144",
+    "APRENDIZADO DE MÁQUINA E CIÊNCIA DE DADOS",
+    "02",
+    "CC",
+    "Ricardo Prudencio",
+    "2T45 3T23 5T2345",
+    60
+  ],
+  [
+    "CIN0144",
+    "APRENDIZADO DE MÁQUINA E CIÊNCIA DE DADOS",
+    "03",
+    "SI",
+    "Juscimara Avelino",
+    "36T6 3N1 5N23 6N123",
+    90
+  ],
+  [
+    "CIN0144",
+    "APRENDIZADO DE MÁQUINA E CIÊNCIA DE DADOS",
+    "04",
+    "SI",
+    "Rodrigo Soares",
+    "36T6 3N1 5N23 6N123",
+    30
+  ],
+  [
+    "CIN0219",
+    "APRENDIZADO NÃO SUPERVISIONADO",
+    "01",
+    "IA",
+    "Francisco Carvalho",
+    "3T23 5T45",
+    60
+  ],
+  [
+    "CIN0213",
+    "APRENDIZADO POR REFORÇO",
+    "01",
+    "IA",
+    "Adiel Filho",
+    "3M56 5M34",
+    60
+  ],
+  [
+    "CIN0214",
+    "APRENDIZADO PROFUNDO",
+    "01",
+    "IA",
+    "Tsang Ren",
+    "2M34 5M56",
+    60
+  ],
+  [
+    "CIN0134",
+    "ARQUITETURA DE COMPUTADORES E SISTEMAS OPERACIONAIS",
+    "01",
+    "CC",
+    "Andson Balieiro",
+    "3T45 6T23",
+    60
+  ],
+  [
+    "CIN0134",
+    "ARQUITETURA DE COMPUTADORES E SISTEMAS OPERACIONAIS",
+    "02",
+    "SI",
+    "Sergio Cavalcante",
+    "2T6 2N1 4N23",
+    60
+  ],
+  [
+    "CIN0187",
+    "ARQUITETURA EMPRESARIAL",
+    "01",
+    "SI",
+    "Simone Lima",
+    "3T6 3N1 5N23",
+    60
+  ],
+  [
+    "CIN0102",
+    "AVALIAÇÃO DE DESEMPENHO DE SISTEMAS",
+    "01",
+    "CC / EC / IA / SI",
+    "Paulo Maciel",
+    "3M34 5M56",
+    60
+  ],
+  [
+    "CIN0215",
+    "AVALIAÇÃO DE MODELOS DE INTELIGÊNCIA ARTIFICIAL",
+    "01",
+    "IA",
+    "Cleber Zanchettin",
+    "4M56 6M34",
+    60
+  ],
+  [
+    "CIN0137",
+    "BANCO DE DADOS",
+    "01",
+    "CC / IA",
+    "Valeria Alves",
+    "2M56 4M34",
+    60
+  ],
+  [
+    "CIN0019",
+    "BANCO DE DADOS",
+    "01",
+    "EC",
+    "Robson Fidalgo",
+    "24T45",
+    60
+  ],
+  [
+    "CIN0208",
+    "CIÊNCIA DE DADOS",
+    "01",
+    "IA",
+    "Juscimara Avelino",
+    "6T23",
+    30
+  ],
+  [
+    "CIN0150",
+    "COMPILADORES",
+    "01",
+    "CC",
+    "Rodrigo Almeida",
+    "3M34 5M56",
+    60
+  ],
+  [
+    "CIN0017",
+    "COMPLEMENTOS DE MATEMÁTICA PARA COMPUTAÇÃO",
+    "01",
+    "EC",
+    "Stefan Blawid",
+    "2M56 4M34",
+    60
+  ],
+  [
+    "CIN0039",
+    "COMPUTAÇÃO QUÂNTICA",
+    "01",
+    "CC / EC / IA / SI",
+    "Fernando Neto",
+    "2M56 5M34",
+    60
+  ],
+  [
+    "CIN0190",
+    "COMUNICAÇÃO TÉCNICA E CIENTÍFICA",
+    "01",
+    "SI",
+    "Alexandre Vasconcelos",
+    "2T6 2N1 4N23",
+    60
+  ],
+  [
+    "CIN0131",
+    "CONCEPCAO DE ARTEFATOS DIGITAIS",
+    "01",
+    "CC",
+    "Alex Gomes",
+    "2M56 6M34",
+    60
+  ],
+  [
+    "CIN0131",
+    "CONCEPCAO DE ARTEFATOS DIGITAIS",
+    "02",
+    "SI",
+    "Luiz Morais",
+    "2T6 2N1 4N23",
+    60
+  ],
+  [
+    "CIN0129",
+    "CRIATIVIDADE COMPUTACIONAL",
+    "01",
+    "CC / EC / IA / SI",
+    "Filipe Calegario",
+    "3M56 5M34",
+    60
+  ],
+  [
+    "CIN0136",
+    "DESENVOLVIMENTO DE SOFTWARE",
+    "01",
+    "CC / IA",
+    "Edna Canedo",
+    "2T2345 3T45 5T23",
+    60
+  ],
+  [
+    "CIN0136",
+    "DESENVOLVIMENTO DE SOFTWARE",
+    "02",
+    "CC / IA",
+    "Paola Accioly",
+    "2T2345 3T45 5T23",
+    60
+  ],
+  [
+    "CIN0136",
+    "DESENVOLVIMENTO DE SOFTWARE",
+    "03",
+    "SI",
+    "Kiev Gama",
+    "35T6 2N23 3N1 5N123",
+    60
+  ],
+  [
+    "CIN0136",
+    "DESENVOLVIMENTO DE SOFTWARE",
+    "04",
+    "SI",
+    "Vinicius Garcia",
+    "35T6 2N23 3N1 5N123",
+    60
+  ],
+  [
+    "CIN0021",
+    "ELETROMAGNETISMO",
+    "01",
+    "EC",
+    "Odilon Filho",
+    "3T23 5T45",
+    60
+  ],
+  [
+    "CIN0022",
+    "ELETRÔNICA PARA COMPUTAÇÃO",
+    "01",
+    "EC",
+    "Stefan Blawid",
+    "2M34 5M56",
+    60
+  ],
+  [
+    "CIN0183",
+    "EMPREENDIMENTOS EM INFORMÁTICA",
+    "01",
+    "SI",
+    "Paulo Adeodato",
+    "2T6 2N123",
+    60
+  ],
+  [
+    "CIN0200",
+    "ENGENHARIA DE REQUISITOS",
+    "01",
+    "CC / EC / IA / SI",
+    "Jaelson Castro",
+    "2T23 4T45",
+    60
+  ],
+  [
+    "CIN0235",
+    "ENGENHARIA DE SOFTWARE ASSISTIDA POR IA",
+    "01",
+    "CC / EC / IA / SI",
+    "Vinicius Garcia",
+    "2T6 2N1 3N23",
+    60
+  ],
+  [
+    "CIN0025",
+    "ENGENHARIA DE SOFTWARE E SISTEMAS",
+    "01",
+    "EC",
+    "Breno Miranda",
+    "3T45 5T23",
+    60
+  ],
+  [
+    "CIN0216",
+    "ENGENHARIA DE SOFTWARE PARA INTELIGÊNCIA ARTIFICIAL",
+    "01",
+    "IA",
+    "Edna Canedo",
+    "2M56 4M34",
+    60
+  ],
+  [
+    "CIN0142",
+    "ESTATÍSTICA E PROBABILIDADE PARA COMPUTAÇÃO",
+    "01",
+    "CC",
+    "Renata Souza",
+    "2T23 4T45",
+    60
+  ],
+  [
+    "CIN0016",
+    "ESTATÍSTICA E PROBABILIDADE PARA COMPUTAÇÃO",
+    "01",
+    "EC / IA",
+    "Jamilson Dantas",
+    "3T45 5T23",
+    60
+  ],
+  [
+    "CIN0142",
+    "ESTATÍSTICA E PROBABILIDADE PARA COMPUTAÇÃO",
+    "02",
+    "SI",
+    "Maira Santana",
+    "4T6 2N23 4N1",
+    60
+  ],
+  [
+    "CIN0135",
+    "ESTRUTURAS DE DADOS ORIENTADAS A OBJETOS",
+    "01",
+    "CC / IA",
+    "Paulo Fonseca",
+    "3T23 5T45",
+    60
+  ],
+  [
+    "CIN0135",
+    "ESTRUTURAS DE DADOS ORIENTADAS A OBJETOS",
+    "02",
+    "SI",
+    "Francisco Simoes",
+    "6T6 3N23 6N1",
+    60
+  ],
+  [
+    "CIN0005",
+    "FUNDAMENTOS DE PROGRAMAÇÃO IMPERATIVA",
+    "01",
+    "EC",
+    "Alexandre Mota",
+    "2T23 4T45",
+    60
+  ],
+  [
+    "CIN0018",
+    "FUNDAMENTOS DE REDES DE COMPUTADORES",
+    "01",
+    "EC",
+    "Renato Moraes",
+    "3M56 6M34",
+    60
+  ],
+  [
+    "CIN0027",
+    "FUNDAMENTOS DE SISTEMAS DE CONTROLE",
+    "01",
+    "EC",
+    "Adrien Petiteville",
+    "2M56 4M34",
+    60
+  ],
+  [
+    "CIN0168",
+    "FUNDAMENTOS DE TESTE DE SOFTWARE",
+    "01",
+    "CC / EC / IA / SI",
+    "Paola Accioly",
+    "3T23 5T45",
+    60
+  ],
+  [
+    "CIN0004",
+    "FUNDAMENTOS DE ÁLGEBRA LINEAR",
+    "01",
+    "EC",
+    "Silvio Melo",
+    "36T23",
+    60
+  ],
+  [
+    "CIN0194",
+    "FUNDAMENTOS EM INTERAÇÃO HUMANO-COMPUTADOR",
+    "01",
+    "CC / EC / IA / SI",
+    "A Definir",
+    "4T6 4N1 6N23",
+    60
+  ],
+  [
+    "CIN0233",
+    "GEOMETRIA COMPUTACIONAL",
+    "01",
+    "CC / EC / IA / SI",
+    "Pedro Castro",
+    "6T6 6N123",
+    60
+  ],
+  [
+    "CIN0193",
+    "GESTÃO DE DADOS, INFORMAÇÃO E CONHECIMENTO",
+    "01",
+    "CC / EC / IA / SI",
+    "A Definir",
+    "3T6 3N1 5N23",
+    60
+  ],
+  [
+    "CIN0186",
+    "GESTÃO DE PROCESSOS DE NEGÓCIO",
+    "01",
+    "SI",
+    "Jessyka Vilela",
+    "5T6 3N23 5N1",
+    60
+  ],
+  [
+    "CIN0230",
+    "IA PARA ENGENHARIA DE SOFTWARE",
+    "01",
+    "CC / EC / IA / SI",
+    "Augusto Sampaio",
+    "3M56 5M34",
+    60
+  ],
+  [
+    "IF709",
+    "IMPLEMENTACAO SIST. OPERACIONAIS",
+    "01A",
+    "CC / EC / IA / SI",
+    "Eduardo Tavares",
+    "3M56 5M234",
+    75
+  ],
+  [
+    "CIN0236",
+    "INFORMÁTICA E CIÊNCIA DE DADOS EM SAÚDE",
+    "01",
+    "CC / EC / IA / SI",
+    "Maira Santana",
+    "2T6 2N1 4N23",
+    60
+  ],
+  [
+    "CIN0149",
+    "INFORMÁTICA E SOCIEDADE",
+    "01",
+    "CC",
+    "Carina Alves",
+    "3M56",
+    30
+  ],
+  [
+    "CIN0013",
+    "INFORMÁTICA E SOCIEDADE",
+    "01",
+    "EC",
+    "Carina Alves",
+    "3M34",
+    30
+  ],
+  [
+    "IF788",
+    "INICIACAO CIENTIFICA 1",
+    "01A",
+    "CC / EC / IA / SI",
+    "Teresa Ludermir",
+    "3N45 5N345",
+    75
+  ],
+  [
+    "IF789",
+    "INICIACAO CIENTIFICA 2",
+    "01A",
+    "CC / EC / IA / SI",
+    "Teresa Ludermir",
+    "2N45 4N345",
+    75
+  ],
+  [
+    "CIN0198",
+    "INOVAÇÃO EM SI",
+    "01",
+    "SI",
+    "Sergio Cavalcante",
+    "4T6 2N23 4N1",
+    60
+  ],
+  [
+    "CIN0139",
+    "INTEGRAÇÃO E EVOLUÇÃO DE SISTEMAS DE INFORMAÇÃO",
+    "01",
+    "CC",
+    "Cristiano Araujo",
+    "3M34 4M56 6M3456",
+    60
+  ],
+  [
+    "CIN0139",
+    "INTEGRAÇÃO E EVOLUÇÃO DE SISTEMAS DE INFORMAÇÃO",
+    "02",
+    "CC",
+    "Kiev Gama",
+    "3M34 4M56 6M3456",
+    60
+  ],
+  [
+    "CIN0139",
+    "INTEGRAÇÃO E EVOLUÇÃO DE SISTEMAS DE INFORMAÇÃO",
+    "03",
+    "SI",
+    "Hermano Moura",
+    "26T6 2N1 4N23 6N123",
+    60
+  ],
+  [
+    "CIN0139",
+    "INTEGRAÇÃO E EVOLUÇÃO DE SISTEMAS DE INFORMAÇÃO",
+    "04",
+    "SI",
+    "Kiev Gama",
+    "26T6 2N1 4N23 6N123",
+    60
+  ],
+  [
+    "CIN0210",
+    "INTELIGÊNCIA ARTIFICIAL SIMBÓLICA",
+    "01",
+    "IA",
+    "Ricardo Prudencio",
+    "2M34 4M56",
+    60
+  ],
+  [
+    "CIN0080",
+    "INTERNET DAS COISAS",
+    "01",
+    "CC / EC / IA / SI",
+    "A Definir",
+    "2M34 4M56",
+    60
+  ],
+  [
+    "CIN0143",
+    "INTRODUÇÃO A SISTEMAS DISTRIBUÍDOS E REDES DE COMPUTADORES",
+    "01",
+    "CC",
+    "Carlos Ferraz",
+    "4T23 6T45",
+    60
+  ],
+  [
+    "CIN0143",
+    "INTRODUÇÃO A SISTEMAS DISTRIBUÍDOS E REDES DE COMPUTADORES",
+    "02",
+    "SI",
+    "David Cavalcanti",
+    "5T6 3N23 5N1",
+    60
+  ],
+  [
+    "CIN0024",
+    "INTRODUÇÃO AO APRENDIZADO DE MÁQUINA",
+    "01",
+    "EC",
+    "Germano Vasconcelos",
+    "3M56 5M34",
+    60
+  ],
+  [
+    "CIN0040",
+    "INTRODUÇÃO À APRENDIZAGEM PROFUNDA",
+    "01",
+    "CC / EC / IA / SI",
+    "A Definir",
+    "3T6 3N1 5N23",
+    60
+  ],
+  [
+    "CIN0003",
+    "INTRODUÇÃO À COMPUTAÇÃO",
+    "01",
+    "EC",
+    "Andson Balieiro",
+    "4M56",
+    30
+  ],
+  [
+    "CIN0207",
+    "INTRODUÇÃO À INTELIGÊNCIA ARTIFICIAL",
+    "01",
+    "IA",
+    "Tsang Ren",
+    "2M56 5M34",
+    60
+  ],
+  [
+    "CIN0133",
+    "INTRODUÇÃO À PROGRAMAÇÃO",
+    "01",
+    "CC / IA",
+    "Marcio Cornelio",
+    "23M34 45M56",
+    60
+  ],
+  [
+    "CIN0001",
+    "INTRODUÇÃO À PROGRAMAÇÃO",
+    "01",
+    "EC",
+    "Juliano Iyoda",
+    "2M56 5M34",
+    60
+  ],
+  [
+    "CIN0133",
+    "INTRODUÇÃO À PROGRAMAÇÃO",
+    "02",
+    "CC / IA",
+    "Ricardo Lima",
+    "23M34 45M56",
+    60
+  ],
+  [
+    "CIN0133",
+    "INTRODUÇÃO À PROGRAMAÇÃO",
+    "03",
+    "SI",
+    "Fernanda Delfim",
+    "46T6 2N23 4N1 6N123",
+    120
+  ],
+  [
+    "CIN0133",
+    "INTRODUÇÃO À PROGRAMAÇÃO",
+    "04",
+    "SI",
+    "A Definir",
+    "46T6 2N23 4N1 6N123",
+    120
+  ],
+  [
+    "CIN0100",
+    "INTRODUÇÃO À ROBÓTICA",
+    "01",
+    "EC",
+    "Adrien Petiteville",
+    "3M56 6M34",
+    60
+  ],
+  [
+    "CIN0023",
+    "LABORATÓRIO DE ELETRÔNICA",
+    "01",
+    "EC",
+    "Adrien Petiteville",
+    "3M34",
+    30
+  ],
+  [
+    "CIN0012",
+    "LABORATÓRIO DE ORGANIZAÇÃO E ARQUITETURA DE COMPUTADORES",
+    "01",
+    "EC",
+    "Victor Medeiros",
+    "3T45",
+    30
+  ],
+  [
+    "CIN0002",
+    "LABORATÓRIO DE PROGRAMAÇÃO 1",
+    "01",
+    "EC",
+    "Juliano Iyoda",
+    "3M56",
+    30
+  ],
+  [
+    "CIN0006",
+    "LABORATÓRIO DE PROGRAMAÇÃO 2",
+    "01",
+    "EC",
+    "Alexandre Mota",
+    "2T45",
+    30
+  ],
+  [
+    "CIN0008",
+    "LABORATÓRIO DE SISTEMAS DIGITAIS",
+    "01",
+    "EC",
+    "Victor Medeiros",
+    "5T45",
+    30
+  ],
+  [
+    "CIN0030",
+    "LABORATÓRIO DE SISTEMAS EMBARCADOS",
+    "01",
+    "EC",
+    "Edna Barros",
+    "5T23",
+    30
+  ],
+  [
+    "CIN0141",
+    "LÓGICA PARA COMPUTAÇÃO",
+    "01",
+    "CC / IA",
+    "Ruy Queiroz",
+    "3T45 6T23",
+    60
+  ],
+  [
+    "CIN0014",
+    "LÓGICA PARA COMPUTAÇÃO",
+    "01",
+    "EC",
+    "Anjolina Oliveira",
+    "2T45 4T23",
+    60
+  ],
+  [
+    "CIN0141",
+    "LÓGICA PARA COMPUTAÇÃO",
+    "02",
+    "SI",
+    "Frederico Freitas",
+    "2T6 2N1 4N23",
+    60
+  ],
+  [
+    "CIN0132",
+    "MATEMÁTICA DISCRETA PARA COMPUTAÇÃO",
+    "01",
+    "CC",
+    "Nivan Junior",
+    "3M56 5M34",
+    60
+  ],
+  [
+    "CIN0010",
+    "MATEMÁTICA DISCRETA PARA COMPUTAÇÃO",
+    "01",
+    "EC",
+    "Ricardo Silva",
+    "3M34 5M56",
+    60
+  ],
+  [
+    "CIN0132",
+    "MATEMÁTICA DISCRETA PARA COMPUTAÇÃO",
+    "02",
+    "SI",
+    "Pedro Castro",
+    "5T6 3N23 5N1",
+    60
+  ],
+  [
+    "CIN0132",
+    "MATEMÁTICA DISCRETA PARA COMPUTAÇÃO",
+    "03",
+    "IA",
+    "Caio Maior",
+    "3M56 6M34",
+    60
+  ],
+  [
+    "IF676",
+    "METODOL EXPRESSAO TEC-CIENTIFICA",
+    "01",
+    "EC",
+    "Divanilson Campelo",
+    "4M56 6M234",
+    75
+  ],
+  [
+    "CIN0147",
+    "METODOLOGIA CIENTÍFICA",
+    "01",
+    "CC",
+    "Patricia Tedesco",
+    "4M56 6M34",
+    60
+  ],
+  [
+    "CIN0086",
+    "MICROONDAS",
+    "01",
+    "CC / EC / IA / SI",
+    "Odilon Filho",
+    "3M34 5M56",
+    60
+  ],
+  [
+    "CIN0011",
+    "ORGANIZAÇÃO E ARQUITETURA DE COMPUTADORES",
+    "01",
+    "EC",
+    "Edna Barros",
+    "3T23 5T45",
+    60
+  ],
+  [
+    "IF686",
+    "PARADIGMAS LING.COMPUTACIONAIS",
+    "01A",
+    "EC",
+    "Andre Santos",
+    "2M234 4M56",
+    75
+  ],
+  [
+    "CIN0166",
+    "PLANEJAMENTO E GESTÃO DA QUALIDADE DE SOFTWARE",
+    "01",
+    "CC / EC / IA / SI",
+    "Alexandre Vasconcelos",
+    "4T6 2N23 4N1",
+    60
+  ],
+  [
+    "CIN0077",
+    "PLATAFORMAS DE DISTRIBUIÇÃO",
+    "01",
+    "CC / EC / IA / SI",
+    "Nelson Rosa",
+    "2M56 4M34",
+    60
+  ],
+  [
+    "CIN0026",
+    "PRINCÍPIOS DE COMUNICAÇÕES",
+    "01",
+    "EC",
+    "Daniel Cunha",
+    "4M56 6M34",
+    60
+  ],
+  [
+    "CIN0056",
+    "PROCESSAMENTO DE IMAGEM",
+    "01",
+    "EC",
+    "Carlos Mello",
+    "2M56 4M34",
+    60
+  ],
+  [
+    "CIN0179",
+    "PROCESSAMENTO DE LINGUAGEM NATURAL",
+    "01",
+    "CC / EC / IA / SI",
+    "Flavio Santos",
+    "2T45 4T23",
+    60
+  ],
+  [
+    "CIN0028",
+    "PROCESSAMENTO DE SINAIS",
+    "01",
+    "EC",
+    "Carlos Mello",
+    "2M34 6M56",
+    60
+  ],
+  [
+    "CIN0053",
+    "PROCESSAMENTO GRÁFICO",
+    "01",
+    "CC / EC / IA / SI",
+    "Silvio Melo",
+    "36M56",
+    60
+  ],
+  [
+    "CIN0167",
+    "PROGRAMAÇÃO COM NOVAS TECNOLOGIAS",
+    "01",
+    "CC",
+    "Cristiano Araujo",
+    "3T2345",
+    60
+  ],
+  [
+    "CIN0167",
+    "PROGRAMAÇÃO COM NOVAS TECNOLOGIAS",
+    "02",
+    "CC / EC / IA / SI",
+    "Kiev Gama",
+    "3T2345",
+    60
+  ],
+  [
+    "CIN0203",
+    "PROGRAMAÇÃO COMPETITIVA",
+    "01",
+    "CC / EC / IA / SI",
+    "Gustavo Carvalho",
+    "3T45 5T23",
+    60
+  ],
+  [
+    "CIN0145",
+    "PROGRAMAÇÃO CONCORRENTE",
+    "01",
+    "CC",
+    "Andre Santos",
+    "2M56",
+    30
+  ],
+  [
+    "CIN0146",
+    "PROGRAMAÇÃO FUNCIONAL",
+    "01",
+    "CC",
+    "Andre Santos",
+    "4M34",
+    30
+  ],
+  [
+    "IF822",
+    "PROJETO CO-DESENV. HARD-SOFTWARE",
+    "01A",
+    "EC",
+    "Cristiano Araujo",
+    "2M23456",
+    75
+  ],
+  [
+    "CIN0176",
+    "PROJETO DE DESENVOLVIMENTO",
+    "01",
+    "CC / EC / IA / SI",
+    "Geber Ramalho",
+    "5M3456",
+    60
+  ],
+  [
+    "IF790",
+    "PROJETO DE MONITORIA 1",
+    "01A",
+    "CC / EC",
+    "Valeria Alves",
+    "234M1",
+    45
+  ],
+  [
+    "IF791",
+    "PROJETO DE MONITORIA 2",
+    "01A",
+    "CC / EC",
+    "Valeria Alves",
+    "56M1 6N4",
+    45
+  ],
+  [
+    "CIN0070",
+    "REDES AUTOMOTIVAS",
+    "01",
+    "CC / EC / IA / SI",
+    "Divanilson Campelo",
+    "4M34 6M56",
+    60
+  ],
+  [
+    "CIN0154",
+    "REDES DE COMPUTADORES",
+    "01",
+    "CC / EC / IA / SI",
+    "Kelvin Dias",
+    "4M34 6M56",
+    60
+  ],
+  [
+    "CIN0157",
+    "REDES DE COMPUTADORES 2",
+    "01",
+    "CC / EC / IA / SI",
+    "Djamel Sadok",
+    "2M34 4M56",
+    60
+  ],
+  [
+    "CIN0037",
+    "REDES NEURAIS",
+    "01",
+    "IA",
+    "Adriano Oliveira",
+    "2T45 4T23",
+    60
+  ],
+  [
+    "IN1123",
+    "Realidade Virtual e Aumentada",
+    "01",
+    "CC / EC / IA / SI",
+    "Francisco Simões",
+    "3M34 5M56",
+    60
+  ],
+  [
+    "CIN0115",
+    "SEGURANÇA EM COMPUTAÇÃO EM NUVEM",
+    "01",
+    "CC / EC / IA / SI",
+    "A Definir",
+    "2T23 4T45",
+    60
+  ],
+  [
+    "CIN0173",
+    "SEMINÁRIOS EM ENGENHARIA DE SOFTWARE",
+    "01",
+    "CC / EC / IA / SI",
+    "Paulo Borba",
+    "3T45 5T23",
+    60
+  ],
+  [
+    "CIN0020",
+    "SINAIS E SISTEMAS PARA COMPUTAÇÃO",
+    "01",
+    "EC",
+    "Aluizio Araujo",
+    "4M34 6M56",
+    60
+  ],
+  [
+    "CIN0192",
+    "SISTEMAS DE APOIO À DECISÃO",
+    "01",
+    "CC / EC / IA / SI",
+    "Adiel Filho",
+    "3T6 3N1 5N23",
+    60
+  ],
+  [
+    "CIN0130",
+    "SISTEMAS DIGITAIS",
+    "01",
+    "CC",
+    "Adriano Sarmento",
+    "4M34 6M56",
+    60
+  ],
+  [
+    "CIN0007",
+    "SISTEMAS DIGITAIS",
+    "01",
+    "EC",
+    "Abel Filho",
+    "3T45 5T23",
+    60
+  ],
+  [
+    "CIN0130",
+    "SISTEMAS DIGITAIS",
+    "02",
+    "SI",
+    "Jean Araujo",
+    "3T6 3N1 5N23",
+    60
+  ],
+  [
+    "CIN0029",
+    "SISTEMAS EMBARCADOS",
+    "01",
+    "EC",
+    "Victor Medeiros",
+    "3M34 5M56",
+    60
+  ],
+  [
+    "CIN0015",
+    "SISTEMAS OPERACIONAIS",
+    "01",
+    "EC",
+    "Eduardo Tavares",
+    "3T23 5T45",
+    60
+  ],
+  [
+    "CIN0047",
+    "TENDÊNCIAS EM INTELIGÊNCIA COMPUTACIONAL",
+    "01",
+    "CC / EC / IA / SI",
+    "Rodrigo Soares",
+    "3T23 5T45",
+    60
+  ],
+  [
+    "CIN0231",
+    "TENDÊNCIAS EM INTERFACES HUMANO-COMPUTADOR",
+    "01",
+    "CC / EC / IA / SI",
+    "Judith Kelner",
+    "6T2345",
+    60
+  ],
+  [
+    "CIN0055",
+    "TENDÊNCIAS EM MÍDIA E INTERAÇÃO",
+    "01",
+    "CC / EC / IA / SI",
+    "Giordano Cabral",
+    "3M56 5M34",
+    60
+  ],
+  [
+    "CIN0195",
+    "TENDÊNCIAS EM SISTEMAS DE INFORMAÇÃO",
+    "01",
+    "CC / EC / IA / SI",
+    "A Definir",
+    "5T6 3N23 5N1",
+    60
+  ],
+  [
+    "CIN0148",
+    "TEORIA DA COMPUTAÇÃO",
+    "01",
+    "CC / IA",
+    "Adenilton Silva",
+    "3M34 6M56",
+    60
+  ],
+  [
+    "CIN0033",
+    "TEORIA DA COMPUTAÇÃO",
+    "01",
+    "EC",
+    "Ruy Queiroz",
+    "3M34 5M56",
+    60
+  ],
+  [
+    "CIN0031",
+    "TEORIA E IMPLEMENTAÇÃO DE LINGUAGENS DE PROGRAMAÇÃO",
+    "01",
+    "EC",
+    "Rodrigo Almeida",
+    "3M56 5M34",
+    60
+  ],
+  [
+    "IF990",
+    "TRABALHO DE CONCLUSÃO DE CURSO EM SISTEMAS DE INFORMAÇÃO",
+    "01A",
+    "SI",
+    "Filipe Calegario",
+    "7M23456 7T23456",
+    60
+  ],
+  [
+    "IF813",
+    "TRABALHO DE GRADUACAO",
+    "01A",
+    "EC",
+    "Jamilson Dantas",
+    "7M23456 7T23456",
+    75
+  ],
+  [
+    "IF691",
+    "TRABALHO DE GRADUAÇÃO",
+    "01A",
+    "CC",
+    "Anjolina Oliveira",
+    "7M23456 7T23456",
+    75
+  ],
+  [
+    "IF691",
+    "TRABALHO DE GRADUAÇÃO",
+    "02A",
+    "CC",
+    "Veronica Teichrieb",
+    "7M23456 7T23456",
+    75
+  ],
+  [
+    "CIN0114",
+    "TÉCNICAS DE ATAQUE E DETECÇÃO DE INTRUSÃO",
+    "01",
+    "CC / EC / IA / SI",
+    "Paulo Filho",
+    "3M56 5M34",
+    60
+  ],
+  [
+    "CIN0138",
+    "ÁLGEBRA VETORIAL E LINEAR PARA COMPUTACÃO",
+    "01",
+    "CC / IA",
+    "Fernando Neto",
+    "2M34 5M56",
+    60
+  ],
+  [
+    "CIN0138",
+    "ÁLGEBRA VETORIAL E LINEAR PARA COMPUTACÃO",
+    "02",
+    "SI",
+    "Pedro Castro",
+    "3T6 3N1 5N23",
+    60
+  ],
+  [
+    "CIN0211",
+    "ÉTICA EM INTELIGÊNCIA ARTIFICIAL",
+    "01",
+    "IA",
+    "Teresa Ludermir",
+    "6T45",
+    30
+  ]
+]

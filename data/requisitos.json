@@ -1,0 +1,1829 @@
+{
+  "CC": {
+    "fonte": "https://drive.google.com/file/d/1sfFibExh-Zc-diRYIG0oVkxfEO-uuTKW/view",
+    "disciplinas": {
+      "SISTEMAS DIGITAIS": {
+        "nome": "Sistemas Digitais",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "CONCEPCAO DE ARTEFATOS DIGITAIS": {
+        "nome": "Concepcao de Artefatos Digitais",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "MATEMATICA DISCRETA": {
+        "nome": "Matemática Discreta",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "INTRODUCAO A PROGRAMACAO": {
+        "nome": "Introdução à Programação",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "ARQUITETURA DE COMPUTADORES E SISTEMAS OPERACIONAIS": {
+        "nome": "Arquitetura de Computadores e Sistemas Operacionais",
+        "pre": "Sistemas Digitais",
+        "co": "",
+        "ch": ""
+      },
+      "CALCULO DIFERENCIAL E INTEGRAL": {
+        "nome": "Cálculo Diferencial e Integral",
+        "pre": "Cálculo Diferencial e Integral 1",
+        "co": "",
+        "ch": ""
+      },
+      "ESTRUTURAS DE DADOS ORIENTADAS A OBJETOS": {
+        "nome": "Estruturas de Dados Orientadas a Objetos",
+        "pre": "Introdução à Programação;",
+        "co": "",
+        "ch": ""
+      },
+      "DESENVOLVIMENTO DE SOFTWARE": {
+        "nome": "Desenvolvimento de Software",
+        "pre": "Introdução à Programação",
+        "co": "",
+        "ch": ""
+      },
+      "BANCO DE DADOS": {
+        "nome": "Banco de Dados",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "ALGEBRA VETORIAL E LINEAR PARA COMPUTACAO": {
+        "nome": "Álgebra Vetorial e Linear para Computação",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "INTEGRACAO E EVOLUCAO DE SISTEMAS DE INFORMACAO": {
+        "nome": "Integração e Evolução de Sistemas de Informação",
+        "pre": "Desenvolvimento de Software",
+        "co": "",
+        "ch": ""
+      },
+      "ALGORITMOS": {
+        "nome": "Algoritmos",
+        "pre": "Estruturas de Dados Orientadas a Objetos",
+        "co": "",
+        "ch": ""
+      },
+      "ESTATISTICA E PROBABILIDADE PARA COMPUTACAO": {
+        "nome": "Estatistica e Probabilidade para Computação",
+        "pre": "Cálculo Diferencial e Integral 1",
+        "co": "",
+        "ch": ""
+      },
+      "INTRODUCAO A SISTEMAS DISTRIBUIDOS E REDES DE COMPUTADORES": {
+        "nome": "Introdução a Sistemas Distribuídos e Redes de Computadores",
+        "pre": "Arquitetura de Computadores e Sistemas Operacionais",
+        "co": "",
+        "ch": ""
+      },
+      "LOGICA PARA COMPUTACAO": {
+        "nome": "Lógica para Computação",
+        "pre": "Matemática Discreta",
+        "co": "",
+        "ch": ""
+      },
+      "APRENDIZADO DE MAQUINA E CIENCIA DE DADOS": {
+        "nome": "Aprendizado de Máquina e Ciência de Dados",
+        "pre": "Introdução à Programação; Álgebra Vetorial e Linear para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "INFORMATICA E SOCIEDADE": {
+        "nome": "Informática e Sociedade",
+        "pre": "Concepção de artefatos digitais",
+        "co": "",
+        "ch": ""
+      },
+      "PROGRAMACAO CONCORRENTE": {
+        "nome": "Programação Concorrente",
+        "pre": "Arquitetura de Computadores e Sistemas Operacionais",
+        "co": "",
+        "ch": ""
+      },
+      "PROGRAMACAO FUNCIONAL": {
+        "nome": "Programação Funcional",
+        "pre": "Introdução à Programação",
+        "co": "",
+        "ch": ""
+      },
+      "TEORIA DA COMPUTACAO": {
+        "nome": "Teoria da Computação",
+        "pre": "Lógica para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "METODOLOGIA CIENTIFICA": {
+        "nome": "Metodologia Científica",
+        "pre": "Estatística e Probabilidade para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "COMPILADORES": {
+        "nome": "Compiladores",
+        "pre": "Teoria da Computação; Algoritmos",
+        "co": "",
+        "ch": ""
+      },
+      "TRABALHO DE CONCLUSAO DE CURSO": {
+        "nome": "Trabalho de Conclusão de Curso",
+        "pre": "Metodologia Científica",
+        "co": "",
+        "ch": ""
+      },
+      "AGENTES AUTONOMOS": {
+        "nome": "Agentes Autônomos",
+        "pre": "Aprendizado de Máquina e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "ALGEBRA AVANCADA PARA COMPUTACAO": {
+        "nome": "Álgebra Avançada para Computação",
+        "pre": "Álgebra Vetorial e Linear para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "ALGORITMOS E ESTRUTURAS DE DADOS AVANCADOS": {
+        "nome": "Algoritmos e Estruturas de Dados Avançados",
+        "pre": "Algoritmos",
+        "co": "",
+        "ch": ""
+      },
+      "ALGORITMOS PARA STREAMS DE DADOS": {
+        "nome": "Algoritmos para Streams de Dados",
+        "pre": "Algoritmos; Estatística e Probabilidade para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "ANALISE E ESPECIFICACAO AVANCADA DE REQUISITOS": {
+        "nome": "Análise e Especificação Avançada de Requisitos",
+        "pre": "Engenharia de Requisitos",
+        "co": "",
+        "ch": ""
+      },
+      "ANALISE E MINERACAO DE REDES COMPLEXAS": {
+        "nome": "Análise e Mineração de Redes Complexas",
+        "pre": "Aprendizado de Máquina e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "APLICACOES DE APRENDIZAGEM DE MAQUINA": {
+        "nome": "Aplicações de Aprendizagem de Máquina",
+        "pre": "Aprendizado de Máquina e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "ARQUITETURA DE SISTEMAS": {
+        "nome": "Arquitetura de Sistemas",
+        "pre": "Estrutura de Dados Orientadas a Objetos Desenvolvimento de Software",
+        "co": "",
+        "ch": ""
+      },
+      "ASSINATURA DIGITAL E CERTIFICACAO DIGITAL": {
+        "nome": "Assinatura Digital e Certificação Digital",
+        "pre": "Lógica para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "AVALIACAO DE DESEMPENHO DE REDES": {
+        "nome": "Avaliação de Desempenho de Redes",
+        "pre": "Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "BANCOS DE DADOS NAO CONVENCIONAIS": {
+        "nome": "Bancos de Dados Não-Convencionais",
+        "pre": "Banco de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "COMPUTACAO BIOINSPIRADA": {
+        "nome": "Computação Bioinspirada",
+        "pre": "Aprendizado de Máquina e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "COMPUTACAO EM NUVEM": {
+        "nome": "Computação em Nuvem",
+        "pre": "Introdução a Sistemas Distribuídos e Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "COMPUTACAO EVOLUCIONARIA": {
+        "nome": "Computação Evolucionária",
+        "pre": "Aprendizado de Máquina e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "COMPUTACAO GRAFICA": {
+        "nome": "Computação Gráfica",
+        "pre": "Processamento Gráfico",
+        "co": "",
+        "ch": ""
+      },
+      "COMPUTACAO MUSICAL E PROCESSAMENTO DE SOM": {
+        "nome": "Computação Musical e Processamento de Som",
+        "pre": "Algoritmos",
+        "co": "",
+        "ch": ""
+      },
+      "COMPUTACAO ORIENTADA A SERVICOS": {
+        "nome": "Computação Orientada a Serviços",
+        "pre": "Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "COMPUTACAO QUANTICA": {
+        "nome": "Computação Quântica",
+        "pre": "Álgebra Vetorial e Linear para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "COMPUTACAO UBIQUA": {
+        "nome": "Computação Ubíqua",
+        "pre": "Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "CRIATIVIDADE COMPUTACIONAL": {
+        "nome": "Criatividade Computacional",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "DATA WAREHOUSING": {
+        "nome": "Data warehousing",
+        "pre": "Banco de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "DISPOSITIVOS MULTIMIDIA": {
+        "nome": "Dispositivos Multimídia",
+        "pre": "Sistemas Digitais Álgebra Vetorial e Linear para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "ENGENHARIA DE REQUISITOS": {
+        "nome": "Engenharia de Requisitos",
+        "pre": "Introdução à Programação",
+        "co": "",
+        "ch": ""
+      },
+      "FUNDAMENTOS DE TESTE DE SOFTWARE": {
+        "nome": "Fundamentos de teste de software",
+        "pre": "Desenvolvimento de Software",
+        "co": "",
+        "ch": ""
+      },
+      "FUNDAMENTOS GEOMETRICOS PARA VISAO COMPUTACIONAL": {
+        "nome": "Fundamentos Geométricos para Visão Computacional",
+        "pre": "Processamento Gráfico",
+        "co": "",
+        "ch": ""
+      },
+      "GERENCIA DE CONFIGURACAO DE SOFTWARE SERVICOS E SISTEMAS": {
+        "nome": "Gerência de Configuração de Software, Serviços e Sistemas",
+        "pre": "Desenvolvimento de Software",
+        "co": "",
+        "ch": ""
+      },
+      "GERENCIAMENTO E MONITORAMENTO DE REDES": {
+        "nome": "Gerenciamento e Monitoramento de Redes",
+        "pre": "Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "GESTAO DE NEGOCIOS": {
+        "nome": "Gestão de Negócios",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "GOVERNANCA DE DADOS": {
+        "nome": "Governança de Dados",
+        "pre": "Aprendizado de Máquina e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "INTELIGENCIA ARTIFICIAL COLETIVA": {
+        "nome": "Inteligência Artificial Coletiva",
+        "pre": "Aprendizado de Máquina e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "INTERNET DAS COISAS": {
+        "nome": "Internet das Coisas",
+        "pre": "Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "INTRODUCAO A APRENDIZAGEM POR REFORCO": {
+        "nome": "Introdução à Aprendizagem por Reforço",
+        "pre": "Introdução à Programação; Álgebra Vetorial e Linear para Computação; Estatística e Probabilidade para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "INTRODUCAO A APRENDIZAGEM PROFUNDA": {
+        "nome": "Introdução à Aprendizagem Profunda",
+        "pre": "Aprendizado de Máquina e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "INTRODUCAO A ROBOTICA": {
+        "nome": "Introdução à Robótica",
+        "pre": "Sistemas Digitais",
+        "co": "",
+        "ch": ""
+      },
+      "JOGOS DIGITAIS": {
+        "nome": "Jogos Digitais",
+        "pre": "Desenvolvimento de Software; Programação Concorrente",
+        "co": "",
+        "ch": ""
+      },
+      "METODOLOGIAS DE GERENCIAMENTO DE PROJETO": {
+        "nome": "Metodologias de Gerenciamento de Projeto",
+        "pre": "Integração e Evolução de Sistemas de Informação",
+        "co": "",
+        "ch": ""
+      },
+      "OTIMIZACAO": {
+        "nome": "Otimização",
+        "pre": "Álgebra Vetorial e Linear para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "PLANEJAMENTO E GESTAO DA QUALIDADE DE SOFTWARE": {
+        "nome": "Planejamento e Gestão da Qualidade de Software",
+        "pre": "Desenvolvimento de Software Integração e Evolução de Sistemas de Informação",
+        "co": "",
+        "ch": ""
+      },
+      "PLATAFORMAS DE DISTRIBUICAO": {
+        "nome": "Plataformas de Distribuição",
+        "pre": "Arquitetura de Computadores e Sistemas Operacionais",
+        "co": "",
+        "ch": ""
+      },
+      "PROCESSAMENTO DE CADEIA DE CARACTERES": {
+        "nome": "Processamento de cadeia de caracteres",
+        "pre": "Algoritmos",
+        "co": "",
+        "ch": ""
+      },
+      "PROCESSAMENTO DE DADOS EM LARGA ESCALA": {
+        "nome": "Processamento de Dados em Larga Escala",
+        "pre": "Aprendizado de Máquina e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "PROCESSAMENTO DE IMAGEM": {
+        "nome": "Processamento de Imagem",
+        "pre": "Aprendizado de Máquina e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "PROCESSAMENTO DE LINGUAGEM NATURAL": {
+        "nome": "Processamento de Linguagem Natural",
+        "pre": "Aprendizado de Máquina e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "PROCESSAMENTO DE VOZ": {
+        "nome": "Processamento de voz",
+        "pre": "Aprendizado de Máquina e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "PROCESSAMENTO GRAFICO": {
+        "nome": "Processamento Gráfico",
+        "pre": "Cálculo Diferencial e Integral 1 Álgebra Vetorial e Linear para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "PROGRAMACAO COM NOVAS TECNOLOGIAS": {
+        "nome": "Programação com Novas Tecnologias",
+        "pre": "Desenvolvimento de software",
+        "co": "",
+        "ch": ""
+      },
+      "PROGRAMACAO CONCORRENTE E DISTRIBUIDA": {
+        "nome": "Programação Concorrente e Distribuída",
+        "pre": "Estruturas de dados orientadas a objetos; Introdução a Redes e Sistemas Distribuídos; Programação Concorrente",
+        "co": "",
+        "ch": ""
+      },
+      "PROJETO DE DESENVOLVIMENTO": {
+        "nome": "Projeto de desenvolvimento",
+        "pre": "Desenvolvimento de Software; Integração e Evolução de Sistemas de Informação; Aprendizado de Máquina e Ciência de Dados; Metodologia Científica",
+        "co": "",
+        "ch": ""
+      },
+      "RECUPERACAO DA INFORMACAO": {
+        "nome": "Recuperação da Informação",
+        "pre": "Aprendizado de Máquina e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "REDES AUTOMOTIVAS": {
+        "nome": "Redes Automotivas",
+        "pre": "Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "REDES DE COMPUTADORES": {
+        "nome": "Redes de Computadores",
+        "pre": "Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "REDES DEFINIDAS POR SOFTWARE": {
+        "nome": "Redes Definidas por Software",
+        "pre": "Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "REDES NEURAIS": {
+        "nome": "Redes Neurais",
+        "pre": "Aprendizado de Máquina e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "REDES VEICULARES": {
+        "nome": "Redes Veiculares",
+        "pre": "Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "SEGURANCA DE COMPUTADORES": {
+        "nome": "Segurança de Computadores",
+        "pre": "Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "SEGURANCA DE REDES E SISTEMAS DISTRIBUIDOS": {
+        "nome": "Segurança de Redes e Sistemas Distribuídos",
+        "pre": "Redes de Computadores",
+        "co": "Sistemas Distribuídos",
+        "ch": ""
+      },
+      "SEGURANCA EM COMPUTACAO EM NUVEM": {
+        "nome": "Segurança em Computação em Nuvem",
+        "pre": "Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "SEMINARIOS EM ENGENHARIA DE SOFTWARE": {
+        "nome": "Seminários em Engenharia de Software",
+        "pre": "Desenvolvimento de Software",
+        "co": "",
+        "ch": ""
+      },
+      "SEMINARIOS EM REDES DE COMPUTADORES": {
+        "nome": "Seminários em Redes de Computadores",
+        "pre": "Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "SEMINARIOS EM SEGURANCA": {
+        "nome": "Seminários em Segurança",
+        "pre": "Lógica para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "SISTEMAS DISTRIBUIDOS": {
+        "nome": "Sistemas Distribuídos",
+        "pre": "Introdução a Sistemas Distribuídos e Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "SISTEMAS EMBARCADOS": {
+        "nome": "Sistemas Embarcados",
+        "pre": "Arquitetura de Computadores e Sistemas Operacionais",
+        "co": "",
+        "ch": ""
+      },
+      "TECNICAS DE ATAQUE E DETECCAO DE INTRUSAO": {
+        "nome": "Técnicas de Ataque e Detecção de Intrusão",
+        "pre": "Lógica para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "TENDENCIAS EM MIDIA E INTERACAO": {
+        "nome": "Tendências em Mídia e Interação",
+        "pre": "Processamento Gráfico",
+        "co": "",
+        "ch": ""
+      },
+      "TENDENCIAS EM REDES DE COMPUTADORES": {
+        "nome": "Tendências em Redes de Computadores",
+        "pre": "Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "TENDENCIAS EM SEGURANCA": {
+        "nome": "Tendências em Segurança",
+        "pre": "Lógica para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "TESTE DE SOFTWARE AVANCADO": {
+        "nome": "Teste de Software Avançado",
+        "pre": "Fundamentos de Teste de Software",
+        "co": "",
+        "ch": ""
+      },
+      "TRANSFORMACAO DE CODIGO E MODELOS": {
+        "nome": "Transformação de Código e Modelos",
+        "pre": "Compiladores",
+        "co": "",
+        "ch": ""
+      },
+      "VISAO COMPUTACIONAL": {
+        "nome": "Visão Computacional",
+        "pre": "Processamento de Imagem",
+        "co": "",
+        "ch": ""
+      },
+      "VISUALIZACAO DE DADOS": {
+        "nome": "Visualização de Dados",
+        "pre": "Estatística e Probabilidade para Computação; Introdução à Programação",
+        "co": "",
+        "ch": ""
+      },
+      "ETICA E ASPECTOS JURIDICOS DA COMPUTACAO": {
+        "nome": "Ética e Aspectos Jurídicos da Computação",
+        "pre": "Informática e Sociedade",
+        "co": "",
+        "ch": ""
+      },
+      "INTRODUCAO A LIBRAS": {
+        "nome": "Introdução a Libras",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "LINGUA INGLESA INSTRUMENTAL": {
+        "nome": "Língua Inglesa Instrumental",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "TECNOLOGIA DIVERSIDADE EQUIDADE E INCLUSAO": {
+        "nome": "Tecnologia, Diversidade, Equidade e Inclusão",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "SEGURANCA DE INFORMACAO E SISTEMAS": {
+        "nome": "Segurança de Informação e Sistemas",
+        "pre": "Desenvolvimento de Software; Introdução a Sistemas Distribuídos e Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "METODOS FORRMAIS": {
+        "nome": "Métodos Forrmais",
+        "pre": "Desenvolvimento de Software Lógica para Computação",
+        "co": "",
+        "ch": ""
+      }
+    }
+  },
+  "EC": {
+    "fonte": "https://drive.google.com/file/d/1OviaeY9QZGlXYxiH2yVQYeG26Izttj-L/view",
+    "disciplinas": {
+      "INTRODUCAO A PROGRAMACAO": {
+        "nome": "Introdução à Programação",
+        "pre": "",
+        "co": "Laboratório de Computação",
+        "ch": ""
+      },
+      "LABORATORIO DE PROGRAMACAO": {
+        "nome": "Laboratório de Programação",
+        "pre": "",
+        "co": "Fundamentos de Programação Imperativa",
+        "ch": ""
+      },
+      "CALCULO DIFERENCIAL E INTEGRAL": {
+        "nome": "Cálculo Diferencial e Integral",
+        "pre": "Cálculo Diferencial e Integral 3",
+        "co": "",
+        "ch": ""
+      },
+      "GEOMETRIA ANALITICA": {
+        "nome": "Geometria Analítica",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "INTRODUCAO A COMPUTACAO": {
+        "nome": "Introdução à Computação",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "FUNDAMENTOS DE ALGEBRA LINEAR": {
+        "nome": "Fundamentos de Álgebra Linear",
+        "pre": "Geometria Analítica 1",
+        "co": "",
+        "ch": ""
+      },
+      "FUNDAMENTOS DE PROGRAMACAO IMPERATIVA": {
+        "nome": "Fundamentos de Programação Imperativa",
+        "pre": "Introdução à Programação",
+        "co": "Laboratório de Programação2",
+        "ch": ""
+      },
+      "SISTEMAS DIGITAIS": {
+        "nome": "Sistemas Digitais",
+        "pre": "Introdução à Computação",
+        "co": "Laboratório de Sistemas Digitais",
+        "ch": ""
+      },
+      "LABORATORIO DE SISTEMAS DIGITAIS": {
+        "nome": "Laboratório de Sistemas Digitais",
+        "pre": "",
+        "co": "Sistemas Digitais",
+        "ch": ""
+      },
+      "ALGORITMOS E ESTRUTURAS DE DADOS": {
+        "nome": "Algoritmos e Estruturas de Dados",
+        "pre": "Fundamentos de Programação Imperativa",
+        "co": "",
+        "ch": ""
+      },
+      "FISICA GERAL": {
+        "nome": "Física Geral",
+        "pre": "Física Geral 3",
+        "co": "Cálculo Diferencial e Integral 4",
+        "ch": ""
+      },
+      "MATEMATICA DISCRETA PARA COMPUTACAO": {
+        "nome": "Matemática Discreta para Computação",
+        "pre": "Fundamentos de Álgebra Linear",
+        "co": "",
+        "ch": ""
+      },
+      "ORGANIZACAO E ARQUITETURA DE COMPUTADORES": {
+        "nome": "Organização e Arquitetura de Computadores",
+        "pre": "Sistemas Digitais",
+        "co": "Laboratório de Organização e Arquitetura de Computadores",
+        "ch": ""
+      },
+      "LABORATORIO DE ORGANIZACAO E ARQUITETURA DE COMPUTADORES": {
+        "nome": "Laboratório de Organização e Arquitetura de Computadores",
+        "pre": "",
+        "co": "Organização e Arquitetura de Computadores",
+        "ch": ""
+      },
+      "INFORMATICA E SOCIEDADE": {
+        "nome": "Informática e Sociedade",
+        "pre": "Introdução à Computação",
+        "co": "",
+        "ch": ""
+      },
+      "LOGICA PARA COMPUTACAO": {
+        "nome": "Lógica para Computação",
+        "pre": "Matemática Discreta para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "SISTEMAS OPERACIONAIS": {
+        "nome": "Sistemas Operacionais",
+        "pre": "Organização e Arquitetura de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "ESTATISTICA E PROBABILIDADE PARA COMPUTACAO": {
+        "nome": "Estatística e Probabilidade para Computação",
+        "pre": "Cálculo Diferencial e Integral 2",
+        "co": "",
+        "ch": ""
+      },
+      "COMPLEMENTOS DE MATEMATICA PARA COMPUTACAO": {
+        "nome": "Complementos de Matemática para Computação",
+        "pre": "Cálculo Diferencial e Integral 4",
+        "co": "",
+        "ch": ""
+      },
+      "CIRCUITOS ELETRICOS": {
+        "nome": "Circuitos Elétricos",
+        "pre": "Física Geral 3",
+        "co": "Complementos de Matemática p/ Computação",
+        "ch": ""
+      },
+      "LABORATORIO DE CIRCUITOS ELETRICOS": {
+        "nome": "Laboratório de Circuitos Elétricos",
+        "pre": "",
+        "co": "Circuitos Elétricos 1",
+        "ch": ""
+      },
+      "TEORIA DA COMPUTACAO": {
+        "nome": "Teoria da Computação",
+        "pre": "Lógica para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "FUNDAMENTOS DE REDES DE COMPUTADORES": {
+        "nome": "Fundamentos de Redes de Computadores",
+        "pre": "Sistemas Operacionais",
+        "co": "",
+        "ch": ""
+      },
+      "BANCO DE DADOS": {
+        "nome": "Banco de Dados",
+        "pre": "Algoritmos e Estruturas de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "SINAIS E SISTEMAS PARA COMPUTACAO": {
+        "nome": "Sinais e Sistemas para Computação",
+        "pre": "Complementos de Matemática para Computação, Fundamentos de Álgebra Linear",
+        "co": "",
+        "ch": ""
+      },
+      "ELETROMAGNETISMO": {
+        "nome": "Eletromagnetismo",
+        "pre": "Física Geral 3, Complementos de Matemática para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "ELETRONICA PARA COMPUTACAO": {
+        "nome": "Eletrônica para Computação",
+        "pre": "Circuitos Elétricos 1",
+        "co": "",
+        "ch": ""
+      },
+      "LABORATORIO DE ELETRONICA": {
+        "nome": "Laboratório de Eletrônica",
+        "pre": "",
+        "co": "Eletrônica p/ Computação",
+        "ch": ""
+      },
+      "INTRODUCAO AO APRENDIZADO DE MAQUINA": {
+        "nome": "Introdução ao Aprendizado de Máquina",
+        "pre": "Algoritmos e Estruturas de Dados, Estatística e Probabilidade para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "ENGENHARIA DE SOFTWARE E SISTEMAS": {
+        "nome": "Engenharia de Software e Sistemas",
+        "pre": "Lógica para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "PRINCIPIOS DE COMUNICACOES": {
+        "nome": "Princípios de Comunicações",
+        "pre": "Sinais e Sistemas para Computação, Estatística e Probabilidade para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "FUNDAMENTOS DE SISTEMAS DE CONTROLE": {
+        "nome": "Fundamentos de Sistemas de Controle",
+        "pre": "Sinais e Sistemas para Computação, Circuitos Elétricos 1",
+        "co": "",
+        "ch": ""
+      },
+      "PROCESSAMENTO DE SINAIS": {
+        "nome": "Processamento de Sinais",
+        "pre": "Processamento de Sinais",
+        "co": "",
+        "ch": ""
+      },
+      "SISTEMAS EMBARCADOS": {
+        "nome": "Sistemas Embarcados",
+        "pre": "Eletrônica para Computação",
+        "co": "Laboratório de Sistemas Embarcados",
+        "ch": ""
+      },
+      "LABORATORIO DE SISTEMAS EMBARCADOS": {
+        "nome": "Laboratório de Sistemas Embarcados",
+        "pre": "",
+        "co": "Sistemas Embarcados",
+        "ch": ""
+      },
+      "TEORIA E IMPLEMENTACAO DE LINGUAGENS DE PROGRAMACAO": {
+        "nome": "Teoria e Implementação de Linguagens de Programação",
+        "pre": "Algoritmos e Estruturas de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "PROJETO DE CO DESENVOLVIMENTO HARDWARE SOFTWARE": {
+        "nome": "Projeto de Co-Desenvolvimento Hardware / Software",
+        "pre": "Eletrônica para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "TRABALHO DE CONCLUSAO DE CURSO": {
+        "nome": "Trabalho de Conclusão de Curso",
+        "pre": "Trabalho de Conclusão de Curso 1",
+        "co": "",
+        "ch": ""
+      },
+      "ESTAGIO OBRIGATORIO": {
+        "nome": "Estágio Obrigatório",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "ACOES CURRICULARES DE EXTENSAO": {
+        "nome": "Ações Curriculares de Extensão",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "REDES NEURAIS": {
+        "nome": "Redes Neurais",
+        "pre": "Introdução ao Aprendizado de Máquina",
+        "co": "",
+        "ch": ""
+      },
+      "AGENTES AUTONOMOS": {
+        "nome": "Agentes Autônomos",
+        "pre": "Introdução ao Aprendizado de Máquina",
+        "co": "",
+        "ch": ""
+      },
+      "COMPUTACAO QUANTICA": {
+        "nome": "Computação Quântica",
+        "pre": "Fundamentos de Álgebra Linear",
+        "co": "",
+        "ch": ""
+      },
+      "INTRODUCAO A APRENDIZAGEM PROFUNDA": {
+        "nome": "Introdução à aprendizagem profunda",
+        "pre": "Introdução ao Aprendizado de Máquina",
+        "co": "",
+        "ch": ""
+      },
+      "INTRODUCAO A APRENDIZAGEM POR REFORCO": {
+        "nome": "Introdução à Aprendizagem por Reforço",
+        "pre": "Fundamentos de Programação Imperativa, Lógica para Computação, Estatística e Probabilidade para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "APRENDIZAGEM DE MAQUINA QUANTICA": {
+        "nome": "Aprendizagem de Máquina Quântica",
+        "pre": "Introdução ao Aprendizado de Máquina, Computação Quântica",
+        "co": "",
+        "ch": ""
+      },
+      "APLICACOES DE APRENDIZAGEM DE MAQUINA": {
+        "nome": "Aplicações de Aprendizagem de Máquina",
+        "pre": "Introdução ao Aprendizado de Máquina",
+        "co": "",
+        "ch": ""
+      },
+      "COMPUTACAO EVOLUCIONARIA": {
+        "nome": "Computação Evolucionária",
+        "pre": "Introdução ao Aprendizado de Máquina",
+        "co": "",
+        "ch": ""
+      },
+      "INTELIGENCIA ARTIFICIAL COLETIVA": {
+        "nome": "Inteligência Artificial Coletiva",
+        "pre": "Introdução ao Aprendizado de Máquina",
+        "co": "",
+        "ch": ""
+      },
+      "SEMINARIOS EM INTELIGENCIA COMPUTACIONAL": {
+        "nome": "Seminários em Inteligência Computacional",
+        "pre": "Introdução ao Aprendizado de Máquina",
+        "co": "",
+        "ch": ""
+      },
+      "TENDENCIAS EM INTELIGENCIA COMPUTACIONAL": {
+        "nome": "Tendências em Inteligência Computacional",
+        "pre": "Introdução ao Aprendizado de Máquina",
+        "co": "",
+        "ch": ""
+      },
+      "DISPOSITIVOS MULTIMIDIA": {
+        "nome": "Dispositivos Multimídia",
+        "pre": "Eletrônica para Computação, Processamento de Sinais",
+        "co": "",
+        "ch": ""
+      },
+      "INTERACAO HUMANO COMPUTADOR": {
+        "nome": "Interação Humano Computador",
+        "pre": "Engenharia de Software e Sistemas",
+        "co": "",
+        "ch": ""
+      },
+      "COMPUTACAO GRAFICA": {
+        "nome": "Computação Gráfica",
+        "pre": "Processamento Gráfico",
+        "co": "",
+        "ch": ""
+      },
+      "FUNDAMENTOS GEOMETRICOS PARA VISAO COMPUTACIONAL": {
+        "nome": "Fundamentos Geométricos para Visão Computacional",
+        "pre": "Processamento Gráfico, Fundamentos de Álgebra Linear",
+        "co": "",
+        "ch": ""
+      },
+      "COMPUTACAO MUSICAL E PROCESSAMENTO DE SOM": {
+        "nome": "Computação musical e processamento de som",
+        "pre": "Algoritmos e estruturas de dados",
+        "co": "",
+        "ch": ""
+      },
+      "PROCESSAMENTO GRAFICO": {
+        "nome": "Processamento Gráfico",
+        "pre": "Cálculo Diferencial e Integral 1, Fundamentos de Álgebra Linear",
+        "co": "",
+        "ch": ""
+      },
+      "JOGOS DIGITAIS": {
+        "nome": "Jogos Digitais",
+        "pre": "Algoritmos e Estruturas de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "TENDENCIAS EM MIDIA E INTERACAO": {
+        "nome": "Tendências em Mídia e Interação",
+        "pre": "Processamento de Sinais",
+        "co": "",
+        "ch": ""
+      },
+      "PROCESSAMENTO DE IMAGEM": {
+        "nome": "Processamento de Imagem",
+        "pre": "Processamento de Sinais",
+        "co": "",
+        "ch": ""
+      },
+      "PROCESSAMENTO DE VIDEO": {
+        "nome": "Processamento de Vídeo",
+        "pre": "Processamento de Sinais",
+        "co": "",
+        "ch": ""
+      },
+      "PROCESSAMENTO DE VOZ": {
+        "nome": "Processamento de Voz",
+        "pre": "Processamento de Sinais",
+        "co": "",
+        "ch": ""
+      },
+      "VISAO COMPUTACIONAL": {
+        "nome": "Visão Computacional",
+        "pre": "Processamento de Imagem",
+        "co": "",
+        "ch": ""
+      },
+      "FOTOGRAFIA COMPUTACIONAL": {
+        "nome": "Fotografia Computacional",
+        "pre": "Processamento de Imagem",
+        "co": "",
+        "ch": ""
+      },
+      "SEMINARIOS EM PROCESSAMENTO DE SINAIS": {
+        "nome": "Seminários em Processamento de Sinais",
+        "pre": "Processamento de Sinais",
+        "co": "",
+        "ch": ""
+      },
+      "TENDENCIAS EM PROCESSAMENTO DE SINAIS": {
+        "nome": "Tendências em Processamento de Sinais",
+        "pre": "Processamento de Sinais",
+        "co": "",
+        "ch": ""
+      },
+      "REDES DE COMPUTADORES": {
+        "nome": "Redes de Computadores",
+        "pre": "Fundamentos de Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "REDES SEM FIO": {
+        "nome": "Redes sem Fio",
+        "pre": "Fundamentos de Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "REDES DEFINIDAS POR SOFTWARE": {
+        "nome": "Redes Definidas por Software",
+        "pre": "Fundamentos de Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "REDES VEICULARES": {
+        "nome": "Redes Veiculares",
+        "pre": "Fundamentos de Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "REDES DE ACESSO": {
+        "nome": "Redes de Acesso",
+        "pre": "Fundamentos de Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "REDES AUTOMOTIVAS": {
+        "nome": "Redes Automotivas",
+        "pre": "Fundamentos de Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "GERENCIAMENTO E MONITORAMENTO DE REDES": {
+        "nome": "Gerenciamento e Monitoramento de Redes",
+        "pre": "Fundamentos de Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "AVALIACAO DE DESEMPENHO DE REDES": {
+        "nome": "Avaliação de Desempenho de Redes",
+        "pre": "Fundamentos de Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "COMPUTACAO ORIENTADA A SERVICOS": {
+        "nome": "Computação Orientada a Serviços",
+        "pre": "Fundamento de Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "TECNOLOGIAS DE COMUNICACAO": {
+        "nome": "Tecnologias de Comunicação",
+        "pre": "Fundamentos de Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "SISTEMAS DISTRIBUIDOS": {
+        "nome": "Sistemas Distribuídos",
+        "pre": "Fundamentos de Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "SEGURANCA DE REDES E SISTEMAS DISTRIBUIDOS": {
+        "nome": "Segurança de Redes e Sistemas Distribuídos",
+        "pre": "Fundamentos de Redes de Computadores",
+        "co": "Sistemas Distribuídos",
+        "ch": ""
+      },
+      "PLATAFORMAS DE DISTRIBUICAO": {
+        "nome": "Plataformas de Distribuição",
+        "pre": "Sistemas Operacionais",
+        "co": "",
+        "ch": ""
+      },
+      "PROGRAMACAO CONCORRENTE E DISTRIBUIDA": {
+        "nome": "Programação Concorrente e Distribuída",
+        "pre": "Sistemas Operacionais.",
+        "co": "",
+        "ch": ""
+      },
+      "COMPUTACAO UBIQUA": {
+        "nome": "Computação Ubíqua",
+        "pre": "Fundamentos de Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "SIMULACAO ESTOCASTICA": {
+        "nome": "Simulação Estocástica",
+        "pre": "Complementos de Matemática para Computação, Estatística e Probabilidade para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "INTERNET DAS COISAS": {
+        "nome": "Internet das Coisas",
+        "pre": "Fundamentos de .Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "SEMINARIOS EM REDES DE COMPUTADORES": {
+        "nome": "Seminários em Redes de Computadores",
+        "pre": "Fundamentos de .Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "TENDENCIAS EM REDES DE COMPUTADORES": {
+        "nome": "Tendências em Redes de Computadores",
+        "pre": "Fundamentos de Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "TEORIA DA INFORMACAO": {
+        "nome": "Teoria da Informação",
+        "pre": "Princípios de Comunicações",
+        "co": "",
+        "ch": ""
+      },
+      "LABORATORIO DE COMUNICACOES": {
+        "nome": "Laboratório de Comunicações",
+        "pre": "Princípios de Comunicação, Eletrônica para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "MICROONDAS": {
+        "nome": "Microondas",
+        "pre": "Eletromagnetismo",
+        "co": "",
+        "ch": ""
+      },
+      "PROPAGACAO ELETROMAGNETICA": {
+        "nome": "Propagação Eletromagnética",
+        "pre": "Eletromagnetismo",
+        "co": "",
+        "ch": ""
+      },
+      "ANTENAS": {
+        "nome": "Antenas",
+        "pre": "Eletromagnetismo",
+        "co": "",
+        "ch": ""
+      },
+      "ENLACES DE COMUNICACAO": {
+        "nome": "Enlaces de Comunicação",
+        "pre": "Fundamentos de Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "COMUNICACOES OPTICAS": {
+        "nome": "Comunicações Ópticas",
+        "pre": "Princípios de Comunicações, Eletromagnetismo, Eletrônica para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "COMUNICACOES SEM FIO": {
+        "nome": "Comunicações sem Fio",
+        "pre": "Princípios de Comunicações",
+        "co": "",
+        "ch": ""
+      },
+      "CRIPTOGRAFIA": {
+        "nome": "Criptografia",
+        "pre": "Princípios de Comunicações",
+        "co": "",
+        "ch": ""
+      },
+      "TEORIA DE FILAS": {
+        "nome": "Teoria de Filas",
+        "pre": "Estatística e Probabilidade para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "SEMINARIOS EM COMUNICACOES": {
+        "nome": "Seminários em Comunicações",
+        "pre": "Princípios de Comunicações",
+        "co": "",
+        "ch": ""
+      },
+      "TENDENCIAS EM COMUNICACOES": {
+        "nome": "Tendências em Comunicações",
+        "pre": "Princípios de Comunicações",
+        "co": "",
+        "ch": ""
+      },
+      "SISTEMAS DE CONTROLE NAO LINEAR": {
+        "nome": "Sistemas de Controle Não-Linear",
+        "pre": "Fundamentos de Sistemas de Controle",
+        "co": "",
+        "ch": ""
+      },
+      "CONTROLE ADAPTATIVO": {
+        "nome": "Controle Adaptativo",
+        "pre": "Fundamentos de Sistemas de Controle",
+        "co": "",
+        "ch": ""
+      },
+      "CONTROLE INTELIGENTE": {
+        "nome": "Controle Inteligente",
+        "pre": "Fundamentos de Sistemas de Controle",
+        "co": "",
+        "ch": ""
+      },
+      "PROCESSOS ESTOCASTICOS": {
+        "nome": "Processos Estocásticos",
+        "pre": "Estatística e Probabilidade para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "INTRODUCAO A ROBOTICA": {
+        "nome": "Introdução à Robótica",
+        "pre": "Fundamentos de Sistemas de Controle",
+        "co": "",
+        "ch": ""
+      },
+      "DEPENDABILIDADE": {
+        "nome": "Dependabilidade",
+        "pre": "Complementos de Matemática para Computação, Estatística e Probabilidade para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "AVALIACAO DE DESEMPENHO DE SISTEMAS": {
+        "nome": "Avaliação de Desempenho de Sistemas",
+        "pre": "Complementos de Matemática para Computação, Estatística e Probabilidade para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "OTIMIZACAO": {
+        "nome": "Otimização",
+        "pre": "Fundamentos de Álgebra Linear, Complementos de Matemática para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "TENDENCIAS EM SISTEMAS DE CONTROLE": {
+        "nome": "Tendências em Sistemas de Controle",
+        "pre": "Fundamentos de Sistemas de Controle",
+        "co": "",
+        "ch": ""
+      },
+      "SISTEMAS CRITICOS E DE TEMPO REAL": {
+        "nome": "Sistemas Críticos e de Tempo Real",
+        "pre": "Sistemas Embarcados",
+        "co": "",
+        "ch": ""
+      },
+      "TECNOLOGIAS E PROTOTIPACAO DE SISTEMAS EMBARCADOS": {
+        "nome": "Tecnologias e Prototipação de Sistemas Embarcados",
+        "pre": "Sistemas Embarcados",
+        "co": "",
+        "ch": ""
+      },
+      "PROJETO DE SISTEMAS EMBARCADOS": {
+        "nome": "Projeto de Sistemas Embarcados",
+        "pre": "Sistemas Embarcados",
+        "co": "",
+        "ch": ""
+      },
+      "PROJETO DE CIRCUITOS LOW POWER": {
+        "nome": "Projeto de Circuitos Low-Power",
+        "pre": "Sistemas Embarcados",
+        "co": "",
+        "ch": ""
+      },
+      "TENDENCIAS EM SISTEMAS EMBARCADOS": {
+        "nome": "Tendências em Sistemas Embarcados",
+        "pre": "Sistemas Embarcados",
+        "co": "",
+        "ch": ""
+      },
+      "SEMINARIOS EM SISTEMAS EMBARCADOS": {
+        "nome": "Seminários em Sistemas Embarcados",
+        "pre": "Sistemas Embarcados",
+        "co": "",
+        "ch": ""
+      },
+      "AUDITORIA E SEGURANCA DE SISTEMAS DE INFORMACAO": {
+        "nome": "Auditoria e Segurança de Sistemas de Informação",
+        "pre": "Fundamentos de Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "SEGURANCA DE COMPUTADORES": {
+        "nome": "Segurança de Computadores",
+        "pre": "Fundamentos de Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "ASSINATURA DIGITAL E CERTIFICACAO DIGITAL": {
+        "nome": "Assinatura Digital e Certificação Digital",
+        "pre": "Lógica para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "TECNICAS DE ATAQUE E DETECCAO DE INTRUSAO": {
+        "nome": "Técnicas de Ataque e Detecção de Intrusão",
+        "pre": "Lógica para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "SEGURANCA EM COMPUTACAO EM NUVEM": {
+        "nome": "Segurança em Computação em Nuvem",
+        "pre": "Fundamentos de Redes de Computadores",
+        "co": "",
+        "ch": ""
+      },
+      "TENDENCIAS EM SEGURANCA": {
+        "nome": "Tendências em Segurança",
+        "pre": "Lógica para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "SEMINARIOS EM SEGURANCA": {
+        "nome": "Seminários em Segurança",
+        "pre": "Lógica para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "PROCESSAMENTO DE CADEIA DE CARACTERES": {
+        "nome": "Processamento de Cadeia de Caracteres",
+        "pre": "Algoritmos e Estruturas de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "ALGORITMOS E ESTRUTURAS DE DADOS AVANCADOS": {
+        "nome": "Algoritmos e Estruturas de Dados Avançados",
+        "pre": "Algoritmos e Estruturas de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "FISICA EXPERIMENTAL": {
+        "nome": "Física Experimental",
+        "pre": "Física Geral 3 Física Experimenta l 1",
+        "co": "Física Geral 4",
+        "ch": ""
+      },
+      "PROJETO DE BANCO DE DADOS": {
+        "nome": "Projeto de Banco de Dados",
+        "pre": "Banco de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "DATA WAREHOUSING": {
+        "nome": "Data Warehousing",
+        "pre": "Banco de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "INTRODUCAO A BIOINFORMATICA": {
+        "nome": "Introdução à Bioinformática",
+        "pre": "Algoritmos e Estruturas de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "GESTAO DE NEGOCIOS": {
+        "nome": "Gestão de Negócios",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "PROJETO DE COMPILADORES": {
+        "nome": "Projeto de Compiladores",
+        "pre": "Teoria e Implementação de Linguagens de Programação",
+        "co": "",
+        "ch": ""
+      },
+      "ENGENHARIA DE REQUISITOS": {
+        "nome": "Engenharia de Requisitos",
+        "pre": "Engenharia de Software e Sistemas, Banco de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "ANALISE E PROJETO DE SISTEMAS": {
+        "nome": "Análise e Projeto de Sistemas",
+        "pre": "Engenharia de Software e Sistemas",
+        "co": "",
+        "ch": ""
+      },
+      "CIN INTRODUCAO AOS DISPOSITIVOS SEMICONDUTORES": {
+        "nome": "CIn Introdução aos Dispositivos Semicondutores",
+        "pre": "Eletrônica para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "SISTEMAS DE APOIO A DECISAO": {
+        "nome": "Sistemas de Apoio à Decisão",
+        "pre": "Banco de Dados, Estatística e Probabilidade para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "CRIATIVIDADE COMPUTACIONAL": {
+        "nome": "Criatividade Computacional",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "RELACOES RACIAIS": {
+        "nome": "Relações Raciais",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "INTRODUCAO A LIBRAS": {
+        "nome": "Introdução a Libras",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "LINGUA INGLESA INSTRUMENTAL": {
+        "nome": "Língua Inglesa Instrumental",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      }
+    }
+  },
+  "IA": {
+    "fonte": "https://drive.google.com/file/d/1KYUK-4yrrAE0JQ8XmepuczVVvAnVLlLh/view",
+    "disciplinas": {
+      "CALCULO DIFERENCIAL E INTEGRAL": {
+        "nome": "Cálculo Diferencial e Integral",
+        "pre": "Cálculo Diferencial e Integral 1",
+        "co": "",
+        "ch": ""
+      },
+      "INTRODUCAO A PROGRAMACAO": {
+        "nome": "Introdução à Programação",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "MATEMATICA DISCRETA PARA COMPUTACAO": {
+        "nome": "Matemática Discreta para Computação",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "INTRODUCAO A INTELIGENCIA ARTIFICIAL": {
+        "nome": "Introdução à Inteligência Artificial",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "ALGEBRA VETORIAL E LINEAR PARA COMPUTACAO": {
+        "nome": "Álgebra Vetorial e Linear para Computação",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "ESTRUTURAS DE DADOS ORIENTADAS A OBJETOS": {
+        "nome": "Estruturas de Dados Orientadas a Objetos",
+        "pre": "Introdução à Programação;",
+        "co": "",
+        "ch": ""
+      },
+      "DESENVOLVIMENTO DE SOFTWARE": {
+        "nome": "Desenvolvimento de Software",
+        "pre": "Introdução à Programação",
+        "co": "",
+        "ch": ""
+      },
+      "CIENCIA DE DADOS": {
+        "nome": "Ciência de Dados",
+        "pre": "Introdução à Programação; Introdução à Inteligência Artificial",
+        "co": "Álgebra Vetorial e Linear para Computação",
+        "ch": ""
+      },
+      "BANCO DE DADOS": {
+        "nome": "Banco de Dados",
+        "pre": "Estruturas de Dados Orientadas a Objetos",
+        "co": "",
+        "ch": ""
+      },
+      "ALGORITMOS": {
+        "nome": "Algoritmos",
+        "pre": "Estruturas de Dados Orientadas a Objetos",
+        "co": "",
+        "ch": ""
+      },
+      "ESTATISTICA E PROBABILIDADE PARA COMPUTACAO": {
+        "nome": "Estatística e Probabilidade para Computação",
+        "pre": "Cálculo Diferencial e Integral 1",
+        "co": "",
+        "ch": ""
+      },
+      "INTELIGENCIA ARTIFICIAL SIMBOLICA": {
+        "nome": "Inteligência Artificial Simbólica",
+        "pre": "Introdução à Inteligência Artificial",
+        "co": "",
+        "ch": ""
+      },
+      "LOGICA PARA COMPUTACAO": {
+        "nome": "Lógica para Computação",
+        "pre": "Matemática Discreta para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "ETICA EM INTELIGENCIA ARTIFICIAL": {
+        "nome": "Ética em Inteligência Artificial",
+        "pre": "Introdução à Inteligência Artificial",
+        "co": "",
+        "ch": ""
+      },
+      "APRENDIZADO NAO SUPERVISIONADO": {
+        "nome": "Aprendizado Não Supervisionado",
+        "pre": "Introdução à Programação; Cálculo Diferencial e Integral 1; Álgebra Vetorial e Linear para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "TEORIA DA COMPUTACAO": {
+        "nome": "Teoria da Computação",
+        "pre": "Lógica para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "APRENDIZADO POR REFORCO": {
+        "nome": "Aprendizado por Reforço",
+        "pre": "Introdução à Programação; Álgebra Vetorial e Linear para Computação; Estatística e Probabilidade para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "APRENDIZADO PROFUNDO": {
+        "nome": "Aprendizado Profundo",
+        "pre": "Redes Neurais",
+        "co": "",
+        "ch": ""
+      },
+      "AVALIACAO DE MODELOS DE INTELIGENCIA ARTIFICIAL": {
+        "nome": "Avaliação de Modelos de Inteligência Artificial",
+        "pre": "Aprendizado de Máquina 1; Estatística e Probabilidade para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "ENGENHARIA DE SOFTWARE PARA INTELIGENCIA ARTIFICIAL": {
+        "nome": "Engenharia de Software para Inteligência Artificial",
+        "pre": "Desenvolvimento de Software; Redes Neurais",
+        "co": "",
+        "ch": ""
+      },
+      "INTELIGENCIA ARTIFICIAL GENERATIVA E MODELOS DE LINGUAGEM": {
+        "nome": "Inteligência Artificial Generativa e Modelos de Linguagem",
+        "pre": "Aprendizado Profundo",
+        "co": "",
+        "ch": ""
+      },
+      "METODOLOGIA CIENTIFICA": {
+        "nome": "Metodologia Científica",
+        "pre": "Estatística e Probabilidade para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "TRABALHO DE CONCLUSAO DE CURSO": {
+        "nome": "Trabalho de Conclusão de Curso",
+        "pre": "Metodologia Científica",
+        "co": "",
+        "ch": ""
+      },
+      "AGENTES AUTONOMOS": {
+        "nome": "Agentes Autônomos",
+        "pre": "Aprendizado de Máquina 1",
+        "co": "",
+        "ch": ""
+      },
+      "ANALISE E ESPECIFICACAO AVANCADA DE REQUISITOS DE SISTEMAS": {
+        "nome": "Análise e Especificação Avançada de Requisitos de Sistemas",
+        "pre": "Engenharia de Requisitos",
+        "co": "",
+        "ch": ""
+      },
+      "ANALISE E MINERACAO DE REDES COMPLEXAS": {
+        "nome": "Análise e Mineraçao de Redes ̃ Complexas",
+        "pre": "Aprendizado de Máquina 1, Aprendizado de Máquina 2 e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "ANALISE E PREVISAO DE SERIES TEMPORAIS": {
+        "nome": "Análise e Previsão de Séries Temporais",
+        "pre": "Aprendizado de Máquina 2",
+        "co": "",
+        "ch": ""
+      },
+      "APLICACOES DE APRENDIZAGEM DE MAQUINA": {
+        "nome": "Aplicações de Aprendizagem de Máquina",
+        "pre": "Aprendizado de Máquina 1, Aprendizado de Máquina 2 e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "APRENDIZAGEM DE MAQUINA QUANTICA": {
+        "nome": "Aprendizagem de Máquina Quântica",
+        "pre": "Aprendizado de Máquina 1, Aprendizado de Máquina 2,Computação Quântica",
+        "co": "",
+        "ch": ""
+      },
+      "ARQUITETURA DE COMPUTADORES E SISTEMAS OPERACIONAIS": {
+        "nome": "Arquitetura de Computadores e Sistemas Operacionais",
+        "pre": "Sistemas Digitais",
+        "co": "",
+        "ch": ""
+      },
+      "ARQUITETURA DE SISTEMAS": {
+        "nome": "Arquitetura de Sistemas",
+        "pre": "Estrutura de Dados Orientadas a Objetos Desenvolvimento de Software",
+        "co": "",
+        "ch": ""
+      },
+      "BANCOS DE DADOS NAO CONVENCIONAIS": {
+        "nome": "Bancos de Dados Não-Convencionais",
+        "pre": "Banco de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "COMPILADORES": {
+        "nome": "Compiladores",
+        "pre": "Teoria da Computação; Algoritmos",
+        "co": "",
+        "ch": ""
+      },
+      "COMPUTACAO BIOINSPIRADA": {
+        "nome": "Computaçao Bioinspirada ̃",
+        "pre": "Aprendizado de Máquina 1, Aprendizado de Máquina 2 e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "COMPUTACAO EVOLUCIONARIA": {
+        "nome": "Computação Evolucionária",
+        "pre": "Aprendizado de Máquina 1, Aprendizado de Máquina 2 e Ciência de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "COMPUTACAO QU ANTICA": {
+        "nome": "Computaçao Qu ̃ ântica",
+        "pre": "Álgebra Vetorial e Linear para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "CRIATIVIDADE COMPUTACIONAL": {
+        "nome": "Criatividade Computacional",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "DATA WAREHOUSING": {
+        "nome": "Data warehousing",
+        "pre": "Banco de Dados",
+        "co": "",
+        "ch": ""
+      },
+      "ENGENHARIA DE REQUISITOS": {
+        "nome": "Engenharia de Requisitos",
+        "pre": "Introdução à Programação",
+        "co": "",
+        "ch": ""
+      },
+      "ETICA E ASPECTOS JURIDICOS DA COMPUTACAO": {
+        "nome": "Ética e Aspectos Jurídicos da Computação",
+        "pre": "Informática e Sociedade",
+        "co": "",
+        "ch": ""
+      },
+      "FUNDAMENTOS DE TESTE DE SOFTWARE": {
+        "nome": "Fundamentos de Teste de Software",
+        "pre": "Desenvolvimento de Software",
+        "co": "",
+        "ch": ""
+      },
+      "GERENCIA DE CONFIGURACAO DE SOFTWARE SERVICOS E SISTEMAS": {
+        "nome": "Gerência de Configuraçao de Software, ̃ Serviços e Sistemas",
+        "pre": "Desenvolvimento de Software",
+        "co": "",
+        "ch": ""
+      },
+      "GESTAO DE NEGOCIOS": {
+        "nome": "Gestão de Negócios",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "GOVERNANCA DE DADOS": {
+        "nome": "Governança de Dados",
+        "pre": "Aprendizado de Máquina 1",
+        "co": "",
+        "ch": ""
+      },
+      "INFORMATICA E SOCIEDADE": {
+        "nome": "Informática e Sociedade",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "INOVACOES EM SAUDE COM INTELIGENCIA ARTIFICIAL": {
+        "nome": "Inovações em Saúde com Inteligência Artificial",
+        "pre": "Aprendizado de Máquina 2",
+        "co": "",
+        "ch": ""
+      },
+      "INTELIGENCIA ARTIFICIAL COLETIVA": {
+        "nome": "Inteligência Artificial Coletiva",
+        "pre": "Aprendizado de Máquina 1",
+        "co": "",
+        "ch": ""
+      },
+      "INTELIGENCIA ARTIFICIAL EXPLICAVEL": {
+        "nome": "Inteligência Artificial Explicável",
+        "pre": "Aprendizado de Máquina 1",
+        "co": "",
+        "ch": ""
+      },
+      "INTRODUCAO A LIBRAS": {
+        "nome": "Introdução a Libras",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "LARGE LANGUAGE MODEL OPERATIONS": {
+        "nome": "Large Language Model Operations",
+        "pre": "Inteligência Artificial Generativa e Modelos de Linguagem",
+        "co": "",
+        "ch": ""
+      },
+      "LINGUA INGLESA INSTRUMENTAL": {
+        "nome": "Língua Inglesa Instrumental",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "MACHINE LEARNING OPERATIONS": {
+        "nome": "Machine Learning Operations",
+        "pre": "Aprendizado de Máquina 2",
+        "co": "",
+        "ch": ""
+      },
+      "METODOS FORRMAIS": {
+        "nome": "Métodos Forrmais",
+        "pre": "Desenvolvimento de Software Lógica para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "MODELOS DE FUNDACAO E MODELOS DE VISAO E LINGUAGEM": {
+        "nome": "Modelos de Fundação e Modelos de Visão e Linguagem",
+        "pre": "Inteligência Artificial Generativa e Modelos de Linguagem",
+        "co": "",
+        "ch": ""
+      },
+      "OTIMIZACAO": {
+        "nome": "Otimização",
+        "pre": "Álgebra Vetorial e Linear para Computação",
+        "co": "",
+        "ch": ""
+      },
+      "PROCESSAMENTO DE DADOS EM LARGA ESCALA": {
+        "nome": "Processamento de Dados em Larga Escala",
+        "pre": "Aprendizado de Máquina 1",
+        "co": "",
+        "ch": ""
+      },
+      "PROCESSAMENTO DE IMAGEM": {
+        "nome": "Processamento de Imagem",
+        "pre": "Aprendizado de Máquina 1",
+        "co": "",
+        "ch": ""
+      },
+      "PROCESSAMENTO DE LINGUAGEM NATURAL": {
+        "nome": "Processamento de Linguagem Natural",
+        "pre": "Aprendizado de Máquina 1",
+        "co": "",
+        "ch": ""
+      },
+      "PROGRAMACAO COM NOVAS TECNOLOGIAS": {
+        "nome": "Programação com Novas Tecnologias",
+        "pre": "Desenvolvimento de Software",
+        "co": "",
+        "ch": ""
+      },
+      "PROGRAMACAO FUNCIONAL": {
+        "nome": "Programação Funcional",
+        "pre": "Introdução à Programação",
+        "co": "",
+        "ch": ""
+      },
+      "RECUPERACAO DA INFORMA CAO": {
+        "nome": "Recuperaçao da Informa ̃ ção",
+        "pre": "Aprendizado de Máquina 2",
+        "co": "",
+        "ch": ""
+      },
+      "SEMINARIOS EM ENGENHARIA DE SOFTWARE": {
+        "nome": "Seminários em Engenharia de Software",
+        "pre": "Desenvolvimento de Software",
+        "co": "",
+        "ch": ""
+      },
+      "SISTEMAS DIGITAIS": {
+        "nome": "Sistemas Digitais",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "TECNOLOGIA DIVERSIDADE EQUIDADE E INCLUSAO": {
+        "nome": "Tecnologia, Diversidade, Equidade e Inclusão",
+        "pre": "",
+        "co": "",
+        "ch": ""
+      },
+      "TESTE DE SOFTWARE AVANCADO": {
+        "nome": "Teste de Software Avançado",
+        "pre": "Fundamentos de Teste de Software",
+        "co": "",
+        "ch": ""
+      },
+      "TRANSFORMACAO DE C ODIGO E MODELOS": {
+        "nome": "Transformaçao de C ̃ ódigo e Modelos",
+        "pre": "Compiladores",
+        "co": "",
+        "ch": ""
+      },
+      "VISAO COMPUTACIONAL": {
+        "nome": "Visao Computacional ̃",
+        "pre": "Processamento de Imagem",
+        "co": "",
+        "ch": ""
+      },
+      "VISUALIZACAO DE DADOS": {
+        "nome": "Visualização de Dados",
+        "pre": "Estatística e Probabilidade para Computação; Introdução à Programação",
+        "co": "",
+        "ch": ""
+      }
+    }
+  }
+}

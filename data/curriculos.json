@@ -1,0 +1,3773 @@
+{
+  "CC": {
+    "fonte": "docs/fontes/cc.pdf",
+    "obrigatorias": [
+      "SISTEMAS DIGITAIS",
+      "CONCEPCAO DE ARTEFATOS DIGITAIS",
+      "MATEMÁTICA DISCRETA PARA COMPUTAÇÃO",
+      "INTRODUÇÃO À PROGRAMAÇÃO",
+      "ARQUITETURA DE COMPUTADORES E SISTEMAS OPERACIONAIS",
+      "ESTRUTURAS DE DADOS ORIENTADAS A OBJETOS",
+      "DESENVOLVIMENTO DE SOFTWARE",
+      "CALCULO DIFERENCIAL E INTEGRAL 1",
+      "BANCO DE DADOS",
+      "ÁLGEBRA VETORIAL E LINEAR PARA COMPUTACÃO",
+      "INTEGRAÇÃO E EVOLUÇÃO DE SISTEMAS DE INFORMAÇÃO",
+      "ALGORITMOS",
+      "LÓGICA PARA COMPUTAÇÃO",
+      "ESTATÍSTICA E PROBABILIDADE PARA COMPUTAÇÃO",
+      "INTRODUÇÃO A SISTEMAS DISTRIBUÍDOS E REDES DE COMPUTADORES",
+      "APRENDIZADO DE MÁQUINA E CIÊNCIA DE DADOS",
+      "PROGRAMAÇÃO CONCORRENTE",
+      "PROGRAMAÇÃO FUNCIONAL",
+      "METODOLOGIA CIENTÍFICA",
+      "TEORIA DA COMPUTAÇÃO",
+      "INFORMÁTICA E SOCIEDADE",
+      "COMPILADORES",
+      "TRABALHO DE CONCLUSÃO DE CURSO"
+    ],
+    "eletivas": [
+      "REDES NEURAIS",
+      "AGENTES AUTÔNOMOS",
+      "COMPUTAÇÃO QUÂNTICA",
+      "INTRODUÇÃO À APRENDIZAGEM PROFUNDA",
+      "INTRODUÇÃO À APRENDIZAGEM POR REFORÇO",
+      "APLICAÇÕES DE APRENDIZAGEM DE MÁQUINA",
+      "COMPUTAÇÃO EVOLUCIONÁRIA",
+      "INTELIGÊNCIA ARTIFICIAL COLETIVA",
+      "COMPUTAÇÃO GRÁFICA",
+      "FUNDAMENTOS GEOMÉTRICOS PARA VISÃO COMPUTACIONAL",
+      "COMPUTAÇÃO MUSICAL E PROCESSAMENTO DE SOM",
+      "PROCESSAMENTO GRÁFICO",
+      "JOGOS DIGITAIS",
+      "TENDÊNCIAS EM MÍDIA E INTERAÇÃO",
+      "PROCESSAMENTO DE IMAGEM",
+      "PROCESSAMENTO DE VOZ",
+      "VISÃO COMPUTACIONAL",
+      "REDES DEFINIDAS POR SOFTWARE",
+      "REDES VEICULARES",
+      "REDES AUTOMOTIVAS",
+      "GERENCIAMENTO E MONITORAMENTO DE REDES",
+      "AVALIAÇÃO DE DESEMPENHO DE REDES",
+      "COMPUTAÇÃO ORIENTADA A SERVIÇOS",
+      "SISTEMAS DISTRIBUÍDOS",
+      "SEGURANÇA DE REDES E SISTEMAS DISTRIBUÍDOS",
+      "PLATAFORMAS DE DISTRIBUIÇÃO",
+      "COMPUTAÇÃO UBÍQUA",
+      "INTERNET DAS COISAS",
+      "SEMINÁRIOS EM REDES DE COMPUTADORES",
+      "TENDÊNCIAS EM REDES DE COMPUTADORES",
+      "INTRODUÇÃO À ROBÓTICA",
+      "OTIMIZAÇÃO",
+      "SEGURANÇA DE COMPUTADORES",
+      "ASSINATURA DIGITAL E CERTIFICAÇÃO DIGITAL",
+      "TÉCNICAS DE ATAQUE E DETECÇÃO DE INTRUSÃO",
+      "SEGURANÇA EM COMPUTAÇÃO EM NUVEM",
+      "TENDÊNCIAS EM SEGURANÇA",
+      "SEMINÁRIOS EM SEGURANÇA",
+      "ALGORITMOS E ESTRUTURAS DE DADOS AVANÇADOS",
+      "ALGORITMOS PARA STREAMS DE DADOS",
+      "ÉTICA E ASPECTOS JURÍDICOS DA COMPUTAÇÃO",
+      "DATA WAREHOUSING",
+      "GESTÃO DE NEGÓCIOS",
+      "CRIATIVIDADE COMPUTACIONAL",
+      "VISUALIZAÇÃO DE DADOS",
+      "ANÁLISE E MINERAÇÃO DE REDES COMPLEXAS",
+      "REDES DE COMPUTADORES",
+      "BANCOS DE DADOS NÃO-CONVENCIONAIS",
+      "COMPUTAÇÃO BIOINSPIRADA",
+      "REDES DE COMPUTADORES 2",
+      "SEGURANÇA DE INFORMAÇÃO E SISTEMAS",
+      "SISTEMAS EMBARCADOS",
+      "PROCESSAMENTO DE CADEIA DE CARACTERES",
+      "TECNOLOGIA, DIVERSIDADE, EQUIDADE E INCLUSÃO",
+      "ANÁLISE E ESPECIFICAÇÃO AVANÇADA DE REQUISITOS DE SISTEMAS",
+      "ARQUITETURA DE SISTEMAS",
+      "METODOLOGIAS DE GERENCIAMENTO DE PROJETO",
+      "PLANEJAMENTO E GESTÃO DA QUALIDADE DE SOFTWARE",
+      "PROGRAMAÇÃO COM NOVAS TECNOLOGIAS",
+      "FUNDAMENTOS DE TESTE DE SOFTWARE",
+      "PROGRAMAÇÃO CONCORRENTE E DISTRIBUÍDA",
+      "MÉTODOS FORMAIS",
+      "TESTE DE SOFTWARE AVANÇADO",
+      "TRANSFORMAÇÃO DE CÓDIGO E MODELOS",
+      "SEMINÁRIOS EM ENGENHARIA DE SOFTWARE",
+      "ÁLGEBRA AVANÇADA PARA COMPUTAÇÃO",
+      "DISPOSITIVOS MULTIMÍDIA",
+      "PROJETO DE DESENVOLVIMENTO",
+      "COMPUTAÇÃO EM NUVEM",
+      "RECUPERAÇÃO DA INFORMAÇÃO",
+      "PROCESSAMENTO DE LINGUAGEM NATURAL",
+      "PROCESSAMENTO DE DADOS EM LARGA ESCALA",
+      "GOVERNANÇA DE DADOS",
+      "GERÊNCIA DE CONFIGURAÇÃO DE SOFTWARE, SERVIÇOS E SISTEMAS",
+      "EMPREENDIMENTOS EM INFORMÁTICA",
+      "ENGENHARIA DE REQUISITOS",
+      "PROGRAMAÇÃO COMPETITIVA",
+      "DEPENDABILIDADE",
+      "AVALIAÇÃO DE DESEMPENHO DE SISTEMAS",
+      "SEMINÁRIOS EM LINGUAGENS DE PROGRAMAÇÃO",
+      "PRINCÍPIOS DE INTELIGÊNCIA FINANCEIRA",
+      "IA PARA ENGENHARIA DE SOFTWARE",
+      "TENDÊNCIAS EM INTERFACES HUMANO-COMPUTADOR",
+      "ALGORITMOS DE APROXIMAÇÃO",
+      "GEOMETRIA COMPUTACIONAL",
+      "LINGUA INGLESA INSTRUMENTAL 1",
+      "INTRODUÇÃO A LIBRAS",
+      "CALCULO DIFERENCIAL E INTEGRAL 2"
+    ],
+    "componentes": [
+      {
+        "codigo": "CIN0037",
+        "nome": "REDES NEURAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0038",
+        "nome": "AGENTES AUTÔNOMOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0039",
+        "nome": "COMPUTAÇÃO QUÂNTICA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0040",
+        "nome": "INTRODUÇÃO À APRENDIZAGEM PROFUNDA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0041",
+        "nome": "INTRODUÇÃO À APRENDIZAGEM POR REFORÇO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0043",
+        "nome": "APLICAÇÕES DE APRENDIZAGEM DE MÁQUINA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0044",
+        "nome": "COMPUTAÇÃO EVOLUCIONÁRIA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0045",
+        "nome": "INTELIGÊNCIA ARTIFICIAL COLETIVA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0050",
+        "nome": "COMPUTAÇÃO GRÁFICA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0051",
+        "nome": "FUNDAMENTOS GEOMÉTRICOS PARA VISÃO COMPUTACIONAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0052",
+        "nome": "COMPUTAÇÃO MUSICAL E PROCESSAMENTO DE SOM",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0053",
+        "nome": "PROCESSAMENTO GRÁFICO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0054",
+        "nome": "JOGOS DIGITAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0055",
+        "nome": "TENDÊNCIAS EM MÍDIA E INTERAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0056",
+        "nome": "PROCESSAMENTO DE IMAGEM",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0059",
+        "nome": "PROCESSAMENTO DE VOZ",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0060",
+        "nome": "VISÃO COMPUTACIONAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0067",
+        "nome": "REDES DEFINIDAS POR SOFTWARE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0068",
+        "nome": "REDES VEICULARES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0070",
+        "nome": "REDES AUTOMOTIVAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0071",
+        "nome": "GERENCIAMENTO E MONITORAMENTO DE REDES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0072",
+        "nome": "AVALIAÇÃO DE DESEMPENHO DE REDES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0073",
+        "nome": "COMPUTAÇÃO ORIENTADA A SERVIÇOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0075",
+        "nome": "SISTEMAS DISTRIBUÍDOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0076",
+        "nome": "SEGURANÇA DE REDES E SISTEMAS DISTRIBUÍDOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0077",
+        "nome": "PLATAFORMAS DE DISTRIBUIÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0079",
+        "nome": "COMPUTAÇÃO UBÍQUA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0080",
+        "nome": "INTERNET DAS COISAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0081",
+        "nome": "SEMINÁRIOS EM REDES DE COMPUTADORES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0083",
+        "nome": "TENDÊNCIAS EM REDES DE COMPUTADORES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0100",
+        "nome": "INTRODUÇÃO À ROBÓTICA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0103",
+        "nome": "OTIMIZAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0112",
+        "nome": "SEGURANÇA DE COMPUTADORES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0113",
+        "nome": "ASSINATURA DIGITAL E CERTIFICAÇÃO DIGITAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0114",
+        "nome": "TÉCNICAS DE ATAQUE E DETECÇÃO DE INTRUSÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0115",
+        "nome": "SEGURANÇA EM COMPUTAÇÃO EM NUVEM",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0116",
+        "nome": "TENDÊNCIAS EM SEGURANÇA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0117",
+        "nome": "SEMINÁRIOS EM SEGURANÇA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0119",
+        "nome": "ALGORITMOS E ESTRUTURAS DE DADOS AVANÇADOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0120",
+        "nome": "ALGORITMOS PARA STREAMS DE DADOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0121",
+        "nome": "ÉTICA E ASPECTOS JURÍDICOS DA COMPUTAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0123",
+        "nome": "DATA WAREHOUSING",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0125",
+        "nome": "GESTÃO DE NEGÓCIOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0129",
+        "nome": "CRIATIVIDADE COMPUTACIONAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0152",
+        "nome": "VISUALIZAÇÃO DE DADOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0153",
+        "nome": "ANÁLISE E MINERAÇÃO DE REDES COMPLEXAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0154",
+        "nome": "REDES DE COMPUTADORES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0155",
+        "nome": "BANCOS DE DADOS NÃO-CONVENCIONAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0156",
+        "nome": "COMPUTAÇÃO BIOINSPIRADA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0157",
+        "nome": "REDES DE COMPUTADORES 2",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0158",
+        "nome": "SEGURANÇA DE INFORMAÇÃO E SISTEMAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0159",
+        "nome": "SISTEMAS EMBARCADOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0160",
+        "nome": "PROCESSAMENTO DE CADEIA DE CARACTERES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0161",
+        "nome": "TECNOLOGIA, DIVERSIDADE, EQUIDADE E INCLUSÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0162",
+        "nome": "ANÁLISE E ESPECIFICAÇÃO AVANÇADA DE REQUISITOS DE SISTEMAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0163",
+        "nome": "ARQUITETURA DE SISTEMAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0165",
+        "nome": "METODOLOGIAS DE GERENCIAMENTO DE PROJETO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0166",
+        "nome": "PLANEJAMENTO E GESTÃO DA QUALIDADE DE SOFTWARE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0167",
+        "nome": "PROGRAMAÇÃO COM NOVAS TECNOLOGIAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0168",
+        "nome": "FUNDAMENTOS DE TESTE DE SOFTWARE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0169",
+        "nome": "PROGRAMAÇÃO CONCORRENTE E DISTRIBUÍDA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0170",
+        "nome": "MÉTODOS FORMAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0171",
+        "nome": "TESTE DE SOFTWARE AVANÇADO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0172",
+        "nome": "TRANSFORMAÇÃO DE CÓDIGO E MODELOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0173",
+        "nome": "SEMINÁRIOS EM ENGENHARIA DE SOFTWARE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0174",
+        "nome": "ÁLGEBRA AVANÇADA PARA COMPUTAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0175",
+        "nome": "DISPOSITIVOS MULTIMÍDIA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0176",
+        "nome": "PROJETO DE DESENVOLVIMENTO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0177",
+        "nome": "COMPUTAÇÃO EM NUVEM",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0178",
+        "nome": "RECUPERAÇÃO DA INFORMAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0179",
+        "nome": "PROCESSAMENTO DE LINGUAGEM NATURAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0180",
+        "nome": "PROCESSAMENTO DE DADOS EM LARGA ESCALA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0181",
+        "nome": "GOVERNANÇA DE DADOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0182",
+        "nome": "GERÊNCIA DE CONFIGURAÇÃO DE SOFTWARE, SERVIÇOS E SISTEMAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0183",
+        "nome": "EMPREENDIMENTOS EM INFORMÁTICA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0200",
+        "nome": "ENGENHARIA DE REQUISITOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0203",
+        "nome": "PROGRAMAÇÃO COMPETITIVA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0204",
+        "nome": "DEPENDABILIDADE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0205",
+        "nome": "AVALIAÇÃO DE DESEMPENHO DE SISTEMAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0228",
+        "nome": "SEMINÁRIOS EM LINGUAGENS DE PROGRAMAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0229",
+        "nome": "PRINCÍPIOS DE INTELIGÊNCIA FINANCEIRA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0230",
+        "nome": "IA PARA ENGENHARIA DE SOFTWARE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0231",
+        "nome": "TENDÊNCIAS EM INTERFACES HUMANO-COMPUTADOR",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0232",
+        "nome": "ALGORITMOS DE APROXIMAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0233",
+        "nome": "GEOMETRIA COMPUTACIONAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "LE037",
+        "nome": "LINGUA INGLESA INSTRUMENTAL 1",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "LE716",
+        "nome": "INTRODUÇÃO A LIBRAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "MA027",
+        "nome": "CALCULO DIFERENCIAL E INTEGRAL 2",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0130",
+        "nome": "SISTEMAS DIGITAIS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 1
+      },
+      {
+        "codigo": "CIN0131",
+        "nome": "CONCEPCAO DE ARTEFATOS DIGITAIS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 1
+      },
+      {
+        "codigo": "CIN0132",
+        "nome": "MATEMÁTICA DISCRETA PARA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 1
+      },
+      {
+        "codigo": "CIN0133",
+        "nome": "INTRODUÇÃO À PROGRAMAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 120,
+        "periodo": 1
+      },
+      {
+        "codigo": "CIN0134",
+        "nome": "ARQUITETURA DE COMPUTADORES E SISTEMAS OPERACIONAIS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 2
+      },
+      {
+        "codigo": "CIN0135",
+        "nome": "ESTRUTURAS DE DADOS ORIENTADAS A OBJETOS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 2
+      },
+      {
+        "codigo": "CIN0136",
+        "nome": "DESENVOLVIMENTO DE SOFTWARE",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 120,
+        "periodo": 2
+      },
+      {
+        "codigo": "MA026",
+        "nome": "CALCULO DIFERENCIAL E INTEGRAL 1",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 2
+      },
+      {
+        "codigo": "CIN0137",
+        "nome": "BANCO DE DADOS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 3
+      },
+      {
+        "codigo": "CIN0138",
+        "nome": "ÁLGEBRA VETORIAL E LINEAR PARA COMPUTACÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 3
+      },
+      {
+        "codigo": "CIN0139",
+        "nome": "INTEGRAÇÃO E EVOLUÇÃO DE SISTEMAS DE INFORMAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 120,
+        "periodo": 3
+      },
+      {
+        "codigo": "CIN0140",
+        "nome": "ALGORITMOS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 3
+      },
+      {
+        "codigo": "CIN0141",
+        "nome": "LÓGICA PARA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 4
+      },
+      {
+        "codigo": "CIN0142",
+        "nome": "ESTATÍSTICA E PROBABILIDADE PARA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 4
+      },
+      {
+        "codigo": "CIN0143",
+        "nome": "INTRODUÇÃO A SISTEMAS DISTRIBUÍDOS E REDES DE COMPUTADORES",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 4
+      },
+      {
+        "codigo": "CIN0144",
+        "nome": "APRENDIZADO DE MÁQUINA E CIÊNCIA DE DADOS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 120,
+        "periodo": 4
+      },
+      {
+        "codigo": "CIN0145",
+        "nome": "PROGRAMAÇÃO CONCORRENTE",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": 5
+      },
+      {
+        "codigo": "CIN0146",
+        "nome": "PROGRAMAÇÃO FUNCIONAL",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": 5
+      },
+      {
+        "codigo": "CIN0147",
+        "nome": "METODOLOGIA CIENTÍFICA",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 5
+      },
+      {
+        "codigo": "CIN0148",
+        "nome": "TEORIA DA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 5
+      },
+      {
+        "codigo": "CIN0149",
+        "nome": "INFORMÁTICA E SOCIEDADE",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": 5
+      },
+      {
+        "codigo": "CIN0150",
+        "nome": "COMPILADORES",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 6
+      },
+      {
+        "codigo": "CIN0151",
+        "nome": "TRABALHO DE CONCLUSÃO DE CURSO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "MÓDULO",
+        "cargaHoraria": 60,
+        "periodo": 9
+      }
+    ]
+  },
+  "EC": {
+    "fonte": "docs/fontes/ec.pdf",
+    "obrigatorias": [
+      "INTRODUÇÃO À PROGRAMAÇÃO",
+      "LABORATÓRIO DE PROGRAMAÇÃO 1",
+      "INTRODUÇÃO À COMPUTAÇÃO",
+      "CALCULO DIFERENCIAL E INTEGRAL 1",
+      "GEOMETRIA ANALITICA 1",
+      "FUNDAMENTOS DE ÁLGEBRA LINEAR",
+      "FUNDAMENTOS DE PROGRAMAÇÃO IMPERATIVA",
+      "LABORATÓRIO DE PROGRAMAÇÃO 2",
+      "SISTEMAS DIGITAIS",
+      "LABORATÓRIO DE SISTEMAS DIGITAIS",
+      "CALCULO DIFERENCIAL E INTEGRAL 2",
+      "ALGORITMOS E ESTRUTURAS DE DADOS",
+      "MATEMÁTICA DISCRETA PARA COMPUTAÇÃO",
+      "ORGANIZAÇÃO E ARQUITETURA DE COMPUTADORES",
+      "LABORATÓRIO DE ORGANIZAÇÃO E ARQUITETURA DE COMPUTADORES",
+      "FISICA GERAL 1",
+      "CALCULO DIFERENCIAL E INTEGRAL 3",
+      "INFORMÁTICA E SOCIEDADE",
+      "LÓGICA PARA COMPUTAÇÃO",
+      "SISTEMAS OPERACIONAIS",
+      "ESTATÍSTICA E PROBABILIDADE PARA COMPUTAÇÃO",
+      "FISICA GERAL 3",
+      "CALCULO DIFERENCIAL E INTEGRAL 4",
+      "COMPLEMENTOS DE MATEMÁTICA PARA COMPUTAÇÃO",
+      "FUNDAMENTOS DE REDES DE COMPUTADORES",
+      "BANCO DE DADOS",
+      "TEORIA DA COMPUTAÇÃO",
+      "CIRCUITOS ELÉTRICOS 1",
+      "LABORATÓRIO DE CIRCUITOS ELÉTRICOS 1",
+      "SINAIS E SISTEMAS PARA COMPUTAÇÃO",
+      "ELETROMAGNETISMO",
+      "ELETRÔNICA PARA COMPUTAÇÃO",
+      "LABORATÓRIO DE ELETRÔNICA",
+      "INTRODUÇÃO AO APRENDIZADO DE MÁQUINA",
+      "ENGENHARIA DE SOFTWARE E SISTEMAS",
+      "PRINCÍPIOS DE COMUNICAÇÕES",
+      "FUNDAMENTOS DE SISTEMAS DE CONTROLE",
+      "PROCESSAMENTO DE SINAIS",
+      "SISTEMAS EMBARCADOS",
+      "LABORATÓRIO DE SISTEMAS EMBARCADOS",
+      "TEORIA E IMPLEMENTAÇÃO DE LINGUAGENS DE PROGRAMAÇÃO",
+      "PROJETO DE CO-DESENVOLVIMENTO HARDWARE / SOFTWARE",
+      "TRABALHO DE CONCLUSÃO DE CURSO 1",
+      "ESTÁGIO OBRIGATÓRIO",
+      "TRABALHO DE CONCLUSÃO DE CURSO 2"
+    ],
+    "eletivas": [
+      "REDES NEURAIS",
+      "AGENTES AUTÔNOMOS",
+      "COMPUTAÇÃO QUÂNTICA",
+      "INTRODUÇÃO À APRENDIZAGEM PROFUNDA",
+      "INTRODUÇÃO À APRENDIZAGEM POR REFORÇO",
+      "APRENDIZAGEM DE MÁQUINA QUÂNTICA",
+      "APLICAÇÕES DE APRENDIZAGEM DE MÁQUINA",
+      "COMPUTAÇÃO EVOLUCIONÁRIA",
+      "INTELIGÊNCIA ARTIFICIAL COLETIVA",
+      "SEMINÁRIOS EM INTELIGÊNCIA COMPUTACIONAL",
+      "TENDÊNCIAS EM INTELIGÊNCIA COMPUTACIONAL",
+      "DISPOSITIVOS MULTIMÍDIA",
+      "INTERAÇÃO HUMANO COMPUTADOR",
+      "COMPUTAÇÃO GRÁFICA",
+      "FUNDAMENTOS GEOMÉTRICOS PARA VISÃO COMPUTACIONAL",
+      "COMPUTAÇÃO MUSICAL E PROCESSAMENTO DE SOM",
+      "PROCESSAMENTO GRÁFICO",
+      "JOGOS DIGITAIS",
+      "TENDÊNCIAS EM MÍDIA E INTERAÇÃO",
+      "PROCESSAMENTO DE IMAGEM",
+      "PROCESSAMENTO DE SINAIS 2",
+      "PROCESSAMENTO DE VÍDEO",
+      "PROCESSAMENTO DE VOZ",
+      "VISÃO COMPUTACIONAL",
+      "FOTOGRAFIA COMPUTACIONAL",
+      "SEMINÁRIOS EM PROCESSAMENTO DE SINAIS",
+      "TENDÊNCIAS EM PROCESSAMENTO DE SINAIS",
+      "REDES DE COMPUTADORES",
+      "REDES SEM FIO 1",
+      "REDES SEM FIO 2",
+      "REDES DEFINIDAS POR SOFTWARE",
+      "REDES VEICULARES",
+      "REDES DE ACESSO",
+      "REDES AUTOMOTIVAS",
+      "GERENCIAMENTO E MONITORAMENTO DE REDES",
+      "AVALIAÇÃO DE DESEMPENHO DE REDES",
+      "COMPUTAÇÃO ORIENTADA A SERVIÇOS",
+      "TECNOLOGIAS DE COMUNICAÇÃO",
+      "SISTEMAS DISTRIBUÍDOS",
+      "SEGURANÇA DE REDES E SISTEMAS DISTRIBUÍDOS",
+      "PLATAFORMAS DE DISTRIBUIÇÃO",
+      "PROGRAMAÇÃO CONCORRENTE E DISTRIBUÍDA",
+      "COMPUTAÇÃO UBÍQUA",
+      "INTERNET DAS COISAS",
+      "SEMINÁRIOS EM REDES DE COMPUTADORES",
+      "SIMULAÇÃO ESTOCÁSTICA",
+      "TENDÊNCIAS EM REDES DE COMPUTADORES",
+      "TEORIA DA INFORMAÇÃO",
+      "LABORATÓRIO DE COMUNICAÇÕES",
+      "MICROONDAS",
+      "PROPAGAÇÃO ELETROMAGNÉTICA",
+      "ANTENAS",
+      "ENLACES DE COMUNICAÇÃO",
+      "COMUNICAÇÕES ÓPTICAS",
+      "COMUNICAÇÕES SEM FIO",
+      "CRIPTOGRAFIA",
+      "TEORIA DE FILAS",
+      "SEMINÁRIOS EM COMUNICAÇÕES",
+      "TENDÊNCIAS EM COMUNICAÇÕES",
+      "SISTEMAS DE CONTROLE NÃO-LINEAR",
+      "CONTROLE ADAPTATIVO",
+      "CONTROLE INTELIGENTE",
+      "INTRODUÇÃO À ROBÓTICA",
+      "DEPENDABILIDADE",
+      "AVALIAÇÃO DE DESEMPENHO DE SISTEMAS",
+      "OTIMIZAÇÃO",
+      "TENDÊNCIAS EM SISTEMAS DE CONTROLE",
+      "SISTEMAS CRÍTICOS E DE TEMPO REAL",
+      "TECNOLOGIAS E PROTOTIPAÇÃO DE SISTEMAS EMBARCADOS",
+      "PROJETO DE SISTEMAS EMBARCADOS",
+      "PROJETO DE CIRCUITOS LOW-POWER",
+      "TENDÊNCIAS EM SISTEMA EMBARCADOS",
+      "SEMINÁRIOS EM SISTEMAS EMBARCADOS",
+      "AUDITORIA E SEGURANÇA DE SISTEMAS DE INFORMAÇÃO",
+      "SEGURANÇA DE COMPUTADORES",
+      "ASSINATURA DIGITAL E CERTIFICAÇÃO DIGITAL",
+      "TÉCNICAS DE ATAQUE E DETECÇÃO DE INTRUSÃO",
+      "SEGURANÇA EM COMPUTAÇÃO EM NUVEM",
+      "TENDÊNCIAS EM SEGURANÇA",
+      "SEMINÁRIOS EM SEGURANÇA",
+      "PROCESSAMENTO DE CADEIA DE CARACTERES",
+      "ALGORITMOS E ESTRUTURAS DE DADOS AVANÇADOS",
+      "ALGORITMOS PARA STREAMS DE DADOS",
+      "ÉTICA E ASPECTOS JURÍDICOS DA COMPUTAÇÃO",
+      "PROJETO DE BANCO DE DADOS",
+      "DATA WAREHOUSING",
+      "INTRODUÇÃO À BIOINFORMÁTICA",
+      "GESTÃO DE NEGÓCIOS",
+      "PROJETO DE COMPILADORES",
+      "ANÁLISE E PROJETO DE SISTEMAS",
+      "INTRODUÇÃO AOS DISPOSITIVOS SEMICONDUTORES",
+      "CRIATIVIDADE COMPUTACIONAL",
+      "TECNOLOGIA, DIVERSIDADE, EQUIDADE E INCLUSÃO",
+      "ARQUITETURA DE SISTEMAS",
+      "METODOLOGIAS DE GERENCIAMENTO DE PROJETO",
+      "SISTEMAS DE APOIO À DECISÃO",
+      "PROGRAMAÇÃO COMPETITIVA",
+      "PRINCÍPIOS DE INTELIGÊNCIA FINANCEIRA",
+      "TENDÊNCIAS EM INTERFACES HUMANO-COMPUTADOR",
+      "ALGORITMOS DE APROXIMAÇÃO",
+      "GEOMETRIA COMPUTACIONAL",
+      "PARADIGMAS E PRÁTICAS EM REDES NEURAIS",
+      "PROCESSOS ESTOCÁSTICOS",
+      "FISICA GERAL 2",
+      "FISICA EXPERIMENTAL 1",
+      "FISICA GERAL 4",
+      "FISICA EXPERIMENTAL 2",
+      "INTERAÇÃO HUMANO-COMPUTADOR",
+      "ENGENHARIA DE REQUISITOS",
+      "TESTE DE VALIDAÇÃO DE SOFTWARE",
+      "IMPLEMENTACAO SIST. OPERACIONAIS",
+      "TOPICOS AVANCADOS EM MIDIAS",
+      "PROG.DECLARATIVA B.D.INTELIGENTES",
+      "RELAÇÕES RACIAIS",
+      "LINGUA INGLESA INSTRUMENTAL 1",
+      "INTRODUÇÃO A LIBRAS"
+    ],
+    "componentes": [
+      {
+        "codigo": "CIN0037",
+        "nome": "REDES NEURAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0038",
+        "nome": "AGENTES AUTÔNOMOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0039",
+        "nome": "COMPUTAÇÃO QUÂNTICA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0040",
+        "nome": "INTRODUÇÃO À APRENDIZAGEM PROFUNDA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0041",
+        "nome": "INTRODUÇÃO À APRENDIZAGEM POR REFORÇO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0042",
+        "nome": "APRENDIZAGEM DE MÁQUINA QUÂNTICA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0043",
+        "nome": "APLICAÇÕES DE APRENDIZAGEM DE MÁQUINA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0044",
+        "nome": "COMPUTAÇÃO EVOLUCIONÁRIA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0045",
+        "nome": "INTELIGÊNCIA ARTIFICIAL COLETIVA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0046",
+        "nome": "SEMINÁRIOS EM INTELIGÊNCIA COMPUTACIONAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0047",
+        "nome": "TENDÊNCIAS EM INTELIGÊNCIA COMPUTACIONAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0048",
+        "nome": "DISPOSITIVOS MULTIMÍDIA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0049",
+        "nome": "INTERAÇÃO HUMANO COMPUTADOR",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0050",
+        "nome": "COMPUTAÇÃO GRÁFICA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0051",
+        "nome": "FUNDAMENTOS GEOMÉTRICOS PARA VISÃO COMPUTACIONAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0052",
+        "nome": "COMPUTAÇÃO MUSICAL E PROCESSAMENTO DE SOM",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0053",
+        "nome": "PROCESSAMENTO GRÁFICO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0054",
+        "nome": "JOGOS DIGITAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0055",
+        "nome": "TENDÊNCIAS EM MÍDIA E INTERAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0056",
+        "nome": "PROCESSAMENTO DE IMAGEM",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0057",
+        "nome": "PROCESSAMENTO DE SINAIS 2",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0058",
+        "nome": "PROCESSAMENTO DE VÍDEO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0059",
+        "nome": "PROCESSAMENTO DE VOZ",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0060",
+        "nome": "VISÃO COMPUTACIONAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0061",
+        "nome": "FOTOGRAFIA COMPUTACIONAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0062",
+        "nome": "SEMINÁRIOS EM PROCESSAMENTO DE SINAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0063",
+        "nome": "TENDÊNCIAS EM PROCESSAMENTO DE SINAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0064",
+        "nome": "REDES DE COMPUTADORES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0065",
+        "nome": "REDES SEM FIO 1",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0066",
+        "nome": "REDES SEM FIO 2",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0067",
+        "nome": "REDES DEFINIDAS POR SOFTWARE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0068",
+        "nome": "REDES VEICULARES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0069",
+        "nome": "REDES DE ACESSO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0070",
+        "nome": "REDES AUTOMOTIVAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0071",
+        "nome": "GERENCIAMENTO E MONITORAMENTO DE REDES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0072",
+        "nome": "AVALIAÇÃO DE DESEMPENHO DE REDES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0073",
+        "nome": "COMPUTAÇÃO ORIENTADA A SERVIÇOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0074",
+        "nome": "TECNOLOGIAS DE COMUNICAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0075",
+        "nome": "SISTEMAS DISTRIBUÍDOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0076",
+        "nome": "SEGURANÇA DE REDES E SISTEMAS DISTRIBUÍDOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0077",
+        "nome": "PLATAFORMAS DE DISTRIBUIÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0078",
+        "nome": "PROGRAMAÇÃO CONCORRENTE E DISTRIBUÍDA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0079",
+        "nome": "COMPUTAÇÃO UBÍQUA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0080",
+        "nome": "INTERNET DAS COISAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0081",
+        "nome": "SEMINÁRIOS EM REDES DE COMPUTADORES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0082",
+        "nome": "SIMULAÇÃO ESTOCÁSTICA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0083",
+        "nome": "TENDÊNCIAS EM REDES DE COMPUTADORES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0084",
+        "nome": "TEORIA DA INFORMAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0085",
+        "nome": "LABORATÓRIO DE COMUNICAÇÕES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0086",
+        "nome": "MICROONDAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0087",
+        "nome": "PROPAGAÇÃO ELETROMAGNÉTICA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0088",
+        "nome": "ANTENAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0089",
+        "nome": "ENLACES DE COMUNICAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0090",
+        "nome": "COMUNICAÇÕES ÓPTICAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0091",
+        "nome": "COMUNICAÇÕES SEM FIO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0092",
+        "nome": "CRIPTOGRAFIA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0093",
+        "nome": "TEORIA DE FILAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0094",
+        "nome": "SEMINÁRIOS EM COMUNICAÇÕES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0095",
+        "nome": "TENDÊNCIAS EM COMUNICAÇÕES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0096",
+        "nome": "SISTEMAS DE CONTROLE NÃO-LINEAR",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0097",
+        "nome": "CONTROLE ADAPTATIVO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0098",
+        "nome": "CONTROLE INTELIGENTE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0100",
+        "nome": "INTRODUÇÃO À ROBÓTICA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0101",
+        "nome": "DEPENDABILIDADE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0102",
+        "nome": "AVALIAÇÃO DE DESEMPENHO DE SISTEMAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0103",
+        "nome": "OTIMIZAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0104",
+        "nome": "TENDÊNCIAS EM SISTEMAS DE CONTROLE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0105",
+        "nome": "SISTEMAS CRÍTICOS E DE TEMPO REAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0106",
+        "nome": "TECNOLOGIAS E PROTOTIPAÇÃO DE SISTEMAS EMBARCADOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0107",
+        "nome": "PROJETO DE SISTEMAS EMBARCADOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0108",
+        "nome": "PROJETO DE CIRCUITOS LOW-POWER",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0109",
+        "nome": "TENDÊNCIAS EM SISTEMA EMBARCADOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0110",
+        "nome": "SEMINÁRIOS EM SISTEMAS EMBARCADOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0111",
+        "nome": "AUDITORIA E SEGURANÇA DE SISTEMAS DE INFORMAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0112",
+        "nome": "SEGURANÇA DE COMPUTADORES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0113",
+        "nome": "ASSINATURA DIGITAL E CERTIFICAÇÃO DIGITAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0114",
+        "nome": "TÉCNICAS DE ATAQUE E DETECÇÃO DE INTRUSÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0115",
+        "nome": "SEGURANÇA EM COMPUTAÇÃO EM NUVEM",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0116",
+        "nome": "TENDÊNCIAS EM SEGURANÇA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0117",
+        "nome": "SEMINÁRIOS EM SEGURANÇA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0118",
+        "nome": "PROCESSAMENTO DE CADEIA DE CARACTERES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0119",
+        "nome": "ALGORITMOS E ESTRUTURAS DE DADOS AVANÇADOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0120",
+        "nome": "ALGORITMOS PARA STREAMS DE DADOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0121",
+        "nome": "ÉTICA E ASPECTOS JURÍDICOS DA COMPUTAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0122",
+        "nome": "PROJETO DE BANCO DE DADOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0123",
+        "nome": "DATA WAREHOUSING",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0124",
+        "nome": "INTRODUÇÃO À BIOINFORMÁTICA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0125",
+        "nome": "GESTÃO DE NEGÓCIOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0126",
+        "nome": "PROJETO DE COMPILADORES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0127",
+        "nome": "ANÁLISE E PROJETO DE SISTEMAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0128",
+        "nome": "INTRODUÇÃO AOS DISPOSITIVOS SEMICONDUTORES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0129",
+        "nome": "CRIATIVIDADE COMPUTACIONAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0161",
+        "nome": "TECNOLOGIA, DIVERSIDADE, EQUIDADE E INCLUSÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0163",
+        "nome": "ARQUITETURA DE SISTEMAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0165",
+        "nome": "METODOLOGIAS DE GERENCIAMENTO DE PROJETO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0192",
+        "nome": "SISTEMAS DE APOIO À DECISÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0203",
+        "nome": "PROGRAMAÇÃO COMPETITIVA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0229",
+        "nome": "PRINCÍPIOS DE INTELIGÊNCIA FINANCEIRA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0231",
+        "nome": "TENDÊNCIAS EM INTERFACES HUMANO-COMPUTADOR",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0232",
+        "nome": "ALGORITMOS DE APROXIMAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0233",
+        "nome": "GEOMETRIA COMPUTACIONAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0237",
+        "nome": "PARADIGMAS E PRÁTICAS EM REDES NEURAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN099",
+        "nome": "PROCESSOS ESTOCÁSTICOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "FI007",
+        "nome": "FISICA GERAL 2",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "FI021",
+        "nome": "FISICA EXPERIMENTAL 1",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 45,
+        "periodo": null
+      },
+      {
+        "codigo": "FI109",
+        "nome": "FISICA GERAL 4",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "FI122",
+        "nome": "FISICA EXPERIMENTAL 2",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 45,
+        "periodo": null
+      },
+      {
+        "codigo": "IF1000",
+        "nome": "INTERAÇÃO HUMANO-COMPUTADOR",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "IF1008",
+        "nome": "ENGENHARIA DE REQUISITOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "IF1009",
+        "nome": "TESTE DE VALIDAÇÃO DE SOFTWARE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "IF709",
+        "nome": "IMPLEMENTACAO SIST. OPERACIONAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 75,
+        "periodo": null
+      },
+      {
+        "codigo": "IF760",
+        "nome": "TOPICOS AVANCADOS EM MIDIAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 75,
+        "periodo": null
+      },
+      {
+        "codigo": "IF799",
+        "nome": "PROG.DECLARATIVA B.D.INTELIGENTES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 75,
+        "periodo": null
+      },
+      {
+        "codigo": "IN816",
+        "nome": "RELAÇÕES RACIAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "LE037",
+        "nome": "LINGUA INGLESA INSTRUMENTAL 1",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "LE716",
+        "nome": "INTRODUÇÃO A LIBRAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0001",
+        "nome": "INTRODUÇÃO À PROGRAMAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 1
+      },
+      {
+        "codigo": "CIN0002",
+        "nome": "LABORATÓRIO DE PROGRAMAÇÃO 1",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": 1
+      },
+      {
+        "codigo": "CIN0003",
+        "nome": "INTRODUÇÃO À COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": 1
+      },
+      {
+        "codigo": "MA026",
+        "nome": "CALCULO DIFERENCIAL E INTEGRAL 1",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 1
+      },
+      {
+        "codigo": "MA036",
+        "nome": "GEOMETRIA ANALITICA 1",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 1
+      },
+      {
+        "codigo": "CIN0004",
+        "nome": "FUNDAMENTOS DE ÁLGEBRA LINEAR",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 2
+      },
+      {
+        "codigo": "CIN0005",
+        "nome": "FUNDAMENTOS DE PROGRAMAÇÃO IMPERATIVA",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 2
+      },
+      {
+        "codigo": "CIN0006",
+        "nome": "LABORATÓRIO DE PROGRAMAÇÃO 2",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": 2
+      },
+      {
+        "codigo": "CIN0007",
+        "nome": "SISTEMAS DIGITAIS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 2
+      },
+      {
+        "codigo": "CIN0008",
+        "nome": "LABORATÓRIO DE SISTEMAS DIGITAIS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": 2
+      },
+      {
+        "codigo": "MA027",
+        "nome": "CALCULO DIFERENCIAL E INTEGRAL 2",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 2
+      },
+      {
+        "codigo": "CIN0009",
+        "nome": "ALGORITMOS E ESTRUTURAS DE DADOS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 3
+      },
+      {
+        "codigo": "CIN0010",
+        "nome": "MATEMÁTICA DISCRETA PARA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 3
+      },
+      {
+        "codigo": "CIN0011",
+        "nome": "ORGANIZAÇÃO E ARQUITETURA DE COMPUTADORES",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 3
+      },
+      {
+        "codigo": "CIN0012",
+        "nome": "LABORATÓRIO DE ORGANIZAÇÃO E ARQUITETURA DE COMPUTADORES",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": 3
+      },
+      {
+        "codigo": "FI006",
+        "nome": "FISICA GERAL 1",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 3
+      },
+      {
+        "codigo": "MA128",
+        "nome": "CALCULO DIFERENCIAL E INTEGRAL 3",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 3
+      },
+      {
+        "codigo": "CIN0013",
+        "nome": "INFORMÁTICA E SOCIEDADE",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": 4
+      },
+      {
+        "codigo": "CIN0014",
+        "nome": "LÓGICA PARA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 4
+      },
+      {
+        "codigo": "CIN0015",
+        "nome": "SISTEMAS OPERACIONAIS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 4
+      },
+      {
+        "codigo": "CIN0016",
+        "nome": "ESTATÍSTICA E PROBABILIDADE PARA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 4
+      },
+      {
+        "codigo": "FI108",
+        "nome": "FISICA GERAL 3",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 4
+      },
+      {
+        "codigo": "MA129",
+        "nome": "CALCULO DIFERENCIAL E INTEGRAL 4",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 4
+      },
+      {
+        "codigo": "CIN0017",
+        "nome": "COMPLEMENTOS DE MATEMÁTICA PARA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 5
+      },
+      {
+        "codigo": "CIN0018",
+        "nome": "FUNDAMENTOS DE REDES DE COMPUTADORES",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 5
+      },
+      {
+        "codigo": "CIN0019",
+        "nome": "BANCO DE DADOS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 5
+      },
+      {
+        "codigo": "CIN0033",
+        "nome": "TEORIA DA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 5
+      },
+      {
+        "codigo": "EL390",
+        "nome": "CIRCUITOS ELÉTRICOS 1",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 5
+      },
+      {
+        "codigo": "EL398",
+        "nome": "LABORATÓRIO DE CIRCUITOS ELÉTRICOS 1",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": 5
+      },
+      {
+        "codigo": "CIN0020",
+        "nome": "SINAIS E SISTEMAS PARA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 6
+      },
+      {
+        "codigo": "CIN0021",
+        "nome": "ELETROMAGNETISMO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 6
+      },
+      {
+        "codigo": "CIN0022",
+        "nome": "ELETRÔNICA PARA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 6
+      },
+      {
+        "codigo": "CIN0023",
+        "nome": "LABORATÓRIO DE ELETRÔNICA",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": 6
+      },
+      {
+        "codigo": "CIN0024",
+        "nome": "INTRODUÇÃO AO APRENDIZADO DE MÁQUINA",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 6
+      },
+      {
+        "codigo": "CIN0025",
+        "nome": "ENGENHARIA DE SOFTWARE E SISTEMAS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 6
+      },
+      {
+        "codigo": "CIN0026",
+        "nome": "PRINCÍPIOS DE COMUNICAÇÕES",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 7
+      },
+      {
+        "codigo": "CIN0027",
+        "nome": "FUNDAMENTOS DE SISTEMAS DE CONTROLE",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 7
+      },
+      {
+        "codigo": "CIN0028",
+        "nome": "PROCESSAMENTO DE SINAIS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 7
+      },
+      {
+        "codigo": "CIN0029",
+        "nome": "SISTEMAS EMBARCADOS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 7
+      },
+      {
+        "codigo": "CIN0030",
+        "nome": "LABORATÓRIO DE SISTEMAS EMBARCADOS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": 7
+      },
+      {
+        "codigo": "CIN0031",
+        "nome": "TEORIA E IMPLEMENTAÇÃO DE LINGUAGENS DE PROGRAMAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 7
+      },
+      {
+        "codigo": "CIN0032",
+        "nome": "PROJETO DE CO-DESENVOLVIMENTO HARDWARE / SOFTWARE",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 8
+      },
+      {
+        "codigo": "CIN0034",
+        "nome": "TRABALHO DE CONCLUSÃO DE CURSO 1",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 9
+      },
+      {
+        "codigo": "CIN0035",
+        "nome": "ESTÁGIO OBRIGATÓRIO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "ESTÁGIO",
+        "cargaHoraria": 180,
+        "periodo": 9
+      },
+      {
+        "codigo": "CIN0036",
+        "nome": "TRABALHO DE CONCLUSÃO DE CURSO 2",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "MÓDULO",
+        "cargaHoraria": 60,
+        "periodo": 10
+      }
+    ]
+  },
+  "IA": {
+    "fonte": "docs/fontes/ia.pdf",
+    "obrigatorias": [
+      "MATEMÁTICA DISCRETA PARA COMPUTAÇÃO",
+      "INTRODUÇÃO À PROGRAMAÇÃO",
+      "INTRODUÇÃO À INTELIGÊNCIA ARTIFICIAL",
+      "CALCULO DIFERENCIAL E INTEGRAL 1",
+      "ESTRUTURAS DE DADOS ORIENTADAS A OBJETOS",
+      "DESENVOLVIMENTO DE SOFTWARE",
+      "ÁLGEBRA VETORIAL E LINEAR PARA COMPUTACÃO",
+      "CIÊNCIA DE DADOS",
+      "CALCULO DIFERENCIAL E INTEGRAL 2",
+      "BANCO DE DADOS",
+      "ALGORITMOS",
+      "ESTATÍSTICA E PROBABILIDADE PARA COMPUTAÇÃO",
+      "APRENDIZADO DE MÁQUINA 1",
+      "INTELIGÊNCIA ARTIFICIAL SIMBÓLICA",
+      "REDES NEURAIS",
+      "LÓGICA PARA COMPUTAÇÃO",
+      "ÉTICA EM INTELIGÊNCIA ARTIFICIAL",
+      "APRENDIZADO DE MÁQUINA 2",
+      "APRENDIZADO NÃO SUPERVISIONADO",
+      "TEORIA DA COMPUTAÇÃO",
+      "APRENDIZADO POR REFORÇO",
+      "APRENDIZADO PROFUNDO",
+      "AVALIAÇÃO DE MODELOS DE INTELIGÊNCIA ARTIFICIAL",
+      "ENGENHARIA DE SOFTWARE PARA INTELIGÊNCIA ARTIFICIAL",
+      "INTELIGÊNCIA ARTIFICIAL GENERATIVA E MODELOS DE LINGUAGEM",
+      "METODOLOGIA CIENTÍFICA",
+      "TRABALHO DE CONCLUSÃO DE CURSO"
+    ],
+    "eletivas": [
+      "FUNDAMENTOS DE REDES DE COMPUTADORES",
+      "AGENTES AUTÔNOMOS",
+      "COMPUTAÇÃO QUÂNTICA",
+      "APRENDIZAGEM DE MÁQUINA QUÂNTICA",
+      "APLICAÇÕES DE APRENDIZAGEM DE MÁQUINA",
+      "COMPUTAÇÃO EVOLUCIONÁRIA",
+      "INTELIGÊNCIA ARTIFICIAL COLETIVA",
+      "PROCESSAMENTO DE IMAGEM",
+      "VISÃO COMPUTACIONAL",
+      "OTIMIZAÇÃO",
+      "TÉCNICAS DE ATAQUE E DETECÇÃO DE INTRUSÃO",
+      "ÉTICA E ASPECTOS JURÍDICOS DA COMPUTAÇÃO",
+      "DATA WAREHOUSING",
+      "GESTÃO DE NEGÓCIOS",
+      "CRIATIVIDADE COMPUTACIONAL",
+      "SISTEMAS DIGITAIS",
+      "ARQUITETURA DE COMPUTADORES E SISTEMAS OPERACIONAIS",
+      "PROGRAMAÇÃO FUNCIONAL",
+      "INFORMÁTICA E SOCIEDADE",
+      "COMPILADORES",
+      "VISUALIZAÇÃO DE DADOS",
+      "ANÁLISE E MINERAÇÃO DE REDES COMPLEXAS",
+      "BANCOS DE DADOS NÃO-CONVENCIONAIS",
+      "COMPUTAÇÃO BIOINSPIRADA",
+      "TECNOLOGIA, DIVERSIDADE, EQUIDADE E INCLUSÃO",
+      "ANÁLISE E ESPECIFICAÇÃO AVANÇADA DE REQUISITOS DE SISTEMAS",
+      "ARQUITETURA DE SISTEMAS",
+      "PROGRAMAÇÃO COM NOVAS TECNOLOGIAS",
+      "FUNDAMENTOS DE TESTE DE SOFTWARE",
+      "MÉTODOS FORMAIS",
+      "TESTE DE SOFTWARE AVANÇADO",
+      "TRANSFORMAÇÃO DE CÓDIGO E MODELOS",
+      "SEMINÁRIOS EM ENGENHARIA DE SOFTWARE",
+      "RECUPERAÇÃO DA INFORMAÇÃO",
+      "PROCESSAMENTO DE LINGUAGEM NATURAL",
+      "PROCESSAMENTO DE DADOS EM LARGA ESCALA",
+      "GOVERNANÇA DE DADOS",
+      "GERÊNCIA DE CONFIGURAÇÃO DE SOFTWARE, SERVIÇOS E SISTEMAS",
+      "ENGENHARIA DE REQUISITOS",
+      "ANÁ LISE E PREVISÃO DE SÉRIES TEMPORAIS",
+      "INOVAÇÕES EM SAÚDE COM INTELIGÊNCIA ARTIFICIAL",
+      "INTELIGÊNCIA ARTIFICIAL EXPLICÁVEL",
+      "LARGE LANGUAGE MODEL OPERATIONS",
+      "MACHINE LEARNING OPERATIONS",
+      "MODELOS DE FUNDAÇÃO E MODELOS DE VISÃO E LINGUAGEM",
+      "PRINCÍPIOS DE INTELIGÊNCIA FINANCEIRA",
+      "ALGORITMOS DE APROXIMAÇÃO",
+      "GEOMETRIA COMPUTACIONAL",
+      "ENGENHARIA DE REQUISITOS",
+      "LINGUA INGLESA INSTRUMENTAL 1",
+      "INTRODUÇÃO A LIBRAS"
+    ],
+    "componentes": [
+      {
+        "codigo": "CIN0018",
+        "nome": "FUNDAMENTOS DE REDES DE COMPUTADORES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0038",
+        "nome": "AGENTES AUTÔNOMOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0039",
+        "nome": "COMPUTAÇÃO QUÂNTICA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0042",
+        "nome": "APRENDIZAGEM DE MÁQUINA QUÂNTICA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0043",
+        "nome": "APLICAÇÕES DE APRENDIZAGEM DE MÁQUINA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0044",
+        "nome": "COMPUTAÇÃO EVOLUCIONÁRIA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0045",
+        "nome": "INTELIGÊNCIA ARTIFICIAL COLETIVA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0056",
+        "nome": "PROCESSAMENTO DE IMAGEM",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0060",
+        "nome": "VISÃO COMPUTACIONAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0103",
+        "nome": "OTIMIZAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0114",
+        "nome": "TÉCNICAS DE ATAQUE E DETECÇÃO DE INTRUSÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0121",
+        "nome": "ÉTICA E ASPECTOS JURÍDICOS DA COMPUTAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0123",
+        "nome": "DATA WAREHOUSING",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0125",
+        "nome": "GESTÃO DE NEGÓCIOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0129",
+        "nome": "CRIATIVIDADE COMPUTACIONAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0130",
+        "nome": "SISTEMAS DIGITAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0134",
+        "nome": "ARQUITETURA DE COMPUTADORES E SISTEMAS OPERACIONAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0146",
+        "nome": "PROGRAMAÇÃO FUNCIONAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0149",
+        "nome": "INFORMÁTICA E SOCIEDADE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0150",
+        "nome": "COMPILADORES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0152",
+        "nome": "VISUALIZAÇÃO DE DADOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0153",
+        "nome": "ANÁLISE E MINERAÇÃO DE REDES COMPLEXAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0155",
+        "nome": "BANCOS DE DADOS NÃO-CONVENCIONAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0156",
+        "nome": "COMPUTAÇÃO BIOINSPIRADA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0161",
+        "nome": "TECNOLOGIA, DIVERSIDADE, EQUIDADE E INCLUSÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0162",
+        "nome": "ANÁLISE E ESPECIFICAÇÃO AVANÇADA DE REQUISITOS DE SISTEMAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0163",
+        "nome": "ARQUITETURA DE SISTEMAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0167",
+        "nome": "PROGRAMAÇÃO COM NOVAS TECNOLOGIAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0168",
+        "nome": "FUNDAMENTOS DE TESTE DE SOFTWARE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0170",
+        "nome": "MÉTODOS FORMAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0171",
+        "nome": "TESTE DE SOFTWARE AVANÇADO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0172",
+        "nome": "TRANSFORMAÇÃO DE CÓDIGO E MODELOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0173",
+        "nome": "SEMINÁRIOS EM ENGENHARIA DE SOFTWARE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0178",
+        "nome": "RECUPERAÇÃO DA INFORMAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0179",
+        "nome": "PROCESSAMENTO DE LINGUAGEM NATURAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0180",
+        "nome": "PROCESSAMENTO DE DADOS EM LARGA ESCALA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0181",
+        "nome": "GOVERNANÇA DE DADOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0182",
+        "nome": "GERÊNCIA DE CONFIGURAÇÃO DE SOFTWARE, SERVIÇOS E SISTEMAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0200",
+        "nome": "ENGENHARIA DE REQUISITOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0218",
+        "nome": "ANÁ LISE E PREVISÃO DE SÉRIES TEMPORAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0220",
+        "nome": "INOVAÇÕES EM SAÚDE COM INTELIGÊNCIA ARTIFICIAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0221",
+        "nome": "INTELIGÊNCIA ARTIFICIAL EXPLICÁVEL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0222",
+        "nome": "LARGE LANGUAGE MODEL OPERATIONS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0223",
+        "nome": "MACHINE LEARNING OPERATIONS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0224",
+        "nome": "MODELOS DE FUNDAÇÃO E MODELOS DE VISÃO E LINGUAGEM",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0229",
+        "nome": "PRINCÍPIOS DE INTELIGÊNCIA FINANCEIRA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0232",
+        "nome": "ALGORITMOS DE APROXIMAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0233",
+        "nome": "GEOMETRIA COMPUTACIONAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "IF1008",
+        "nome": "ENGENHARIA DE REQUISITOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "LE037",
+        "nome": "LINGUA INGLESA INSTRUMENTAL 1",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "LE716",
+        "nome": "INTRODUÇÃO A LIBRAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0132",
+        "nome": "MATEMÁTICA DISCRETA PARA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 1
+      },
+      {
+        "codigo": "CIN0133",
+        "nome": "INTRODUÇÃO À PROGRAMAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 120,
+        "periodo": 1
+      },
+      {
+        "codigo": "CIN0207",
+        "nome": "INTRODUÇÃO À INTELIGÊNCIA ARTIFICIAL",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 1
+      },
+      {
+        "codigo": "MA026",
+        "nome": "CALCULO DIFERENCIAL E INTEGRAL 1",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 1
+      },
+      {
+        "codigo": "CIN0135",
+        "nome": "ESTRUTURAS DE DADOS ORIENTADAS A OBJETOS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 2
+      },
+      {
+        "codigo": "CIN0136",
+        "nome": "DESENVOLVIMENTO DE SOFTWARE",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 120,
+        "periodo": 2
+      },
+      {
+        "codigo": "CIN0138",
+        "nome": "ÁLGEBRA VETORIAL E LINEAR PARA COMPUTACÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 2
+      },
+      {
+        "codigo": "CIN0208",
+        "nome": "CIÊNCIA DE DADOS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": 2
+      },
+      {
+        "codigo": "MA027",
+        "nome": "CALCULO DIFERENCIAL E INTEGRAL 2",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 2
+      },
+      {
+        "codigo": "CIN0137",
+        "nome": "BANCO DE DADOS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 3
+      },
+      {
+        "codigo": "CIN0140",
+        "nome": "ALGORITMOS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 3
+      },
+      {
+        "codigo": "CIN0142",
+        "nome": "ESTATÍSTICA E PROBABILIDADE PARA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 3
+      },
+      {
+        "codigo": "CIN0209",
+        "nome": "APRENDIZADO DE MÁQUINA 1",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 3
+      },
+      {
+        "codigo": "CIN0210",
+        "nome": "INTELIGÊNCIA ARTIFICIAL SIMBÓLICA",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 3
+      },
+      {
+        "codigo": "CIN0037",
+        "nome": "REDES NEURAIS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 4
+      },
+      {
+        "codigo": "CIN0141",
+        "nome": "LÓGICA PARA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 4
+      },
+      {
+        "codigo": "CIN0211",
+        "nome": "ÉTICA EM INTELIGÊNCIA ARTIFICIAL",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 30,
+        "periodo": 4
+      },
+      {
+        "codigo": "CIN0212",
+        "nome": "APRENDIZADO DE MÁQUINA 2",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 4
+      },
+      {
+        "codigo": "CIN0219",
+        "nome": "APRENDIZADO NÃO SUPERVISIONADO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 4
+      },
+      {
+        "codigo": "CIN0148",
+        "nome": "TEORIA DA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 5
+      },
+      {
+        "codigo": "CIN0213",
+        "nome": "APRENDIZADO POR REFORÇO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 5
+      },
+      {
+        "codigo": "CIN0214",
+        "nome": "APRENDIZADO PROFUNDO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 5
+      },
+      {
+        "codigo": "CIN0215",
+        "nome": "AVALIAÇÃO DE MODELOS DE INTELIGÊNCIA ARTIFICIAL",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 5
+      },
+      {
+        "codigo": "CIN0216",
+        "nome": "ENGENHARIA DE SOFTWARE PARA INTELIGÊNCIA ARTIFICIAL",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 5
+      },
+      {
+        "codigo": "CIN0217",
+        "nome": "INTELIGÊNCIA ARTIFICIAL GENERATIVA E MODELOS DE LINGUAGEM",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 6
+      },
+      {
+        "codigo": "CIN0147",
+        "nome": "METODOLOGIA CIENTÍFICA",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 8
+      },
+      {
+        "codigo": "CIN0151",
+        "nome": "TRABALHO DE CONCLUSÃO DE CURSO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "MÓDULO",
+        "cargaHoraria": 60,
+        "periodo": 9
+      }
+    ]
+  },
+  "SI": {
+    "fonte": "docs/fontes/si.pdf",
+    "obrigatorias": [
+      "SISTEMAS DIGITAIS",
+      "CONCEPCAO DE ARTEFATOS DIGITAIS",
+      "MATEMÁTICA DISCRETA PARA COMPUTAÇÃO",
+      "INTRODUÇÃO À PROGRAMAÇÃO",
+      "ARQUITETURA DE COMPUTADORES E SISTEMAS OPERACIONAIS",
+      "ESTRUTURAS DE DADOS ORIENTADAS A OBJETOS",
+      "DESENVOLVIMENTO DE SOFTWARE",
+      "CALCULO DIFERENCIAL E INTEGRAL 1",
+      "BANCO DE DADOS",
+      "ÁLGEBRA VETORIAL E LINEAR PARA COMPUTACÃO",
+      "INTEGRAÇÃO E EVOLUÇÃO DE SISTEMAS DE INFORMAÇÃO",
+      "ALGORITMOS",
+      "LÓGICA PARA COMPUTAÇÃO",
+      "ESTATÍSTICA E PROBABILIDADE PARA COMPUTAÇÃO",
+      "INTRODUÇÃO A SISTEMAS DISTRIBUÍDOS E REDES DE COMPUTADORES",
+      "APRENDIZADO DE MÁQUINA E CIÊNCIA DE DADOS",
+      "ADMINISTRAÇÃO CONTEMPORÂNEA",
+      "EMPREENDIMENTOS EM INFORMÁTICA",
+      "ASPECTOS SÓCIO-ECONÔMICOS DE SISTEMAS DE INFORMAÇÃO",
+      "GESTÃO DE PROCESSOS DE NEGÓCIO",
+      "ARQUITETURA EMPRESARIAL",
+      "ESTÁGIO OBRIGATÓRIO",
+      "ANÁLISE E PROJETO DE SISTEMAS DE INFORMAÇÃO",
+      "COMUNICAÇÃO TÉCNICA E CIENTÍFICA",
+      "TRABALHO DE CONCLUSÃO DE CURSO"
+    ],
+    "eletivas": [
+      "GESTÃO DE PESSOAS E EQUIPES",
+      "REDES NEURAIS",
+      "INTRODUÇÃO À APRENDIZAGEM PROFUNDA",
+      "APLICAÇÕES DE APRENDIZAGEM DE MÁQUINA",
+      "ÉTICA E ASPECTOS JURÍDICOS DA COMPUTAÇÃO",
+      "CRIATIVIDADE COMPUTACIONAL",
+      "VISUALIZAÇÃO DE DADOS",
+      "BANCOS DE DADOS NÃO-CONVENCIONAIS",
+      "SEGURANÇA DE INFORMAÇÃO E SISTEMAS",
+      "TECNOLOGIA, DIVERSIDADE, EQUIDADE E INCLUSÃO",
+      "ANÁLISE E ESPECIFICAÇÃO AVANÇADA DE REQUISITOS DE SISTEMAS",
+      "ARQUITETURA DE SISTEMAS",
+      "METODOLOGIAS DE GERENCIAMENTO DE PROJETO",
+      "PLANEJAMENTO E GESTÃO DA QUALIDADE DE SOFTWARE",
+      "PROGRAMAÇÃO COM NOVAS TECNOLOGIAS",
+      "FUNDAMENTOS DE TESTE DE SOFTWARE",
+      "COMPUTAÇÃO EM NUVEM",
+      "TECNOLOGIAS PARA SUPORTE A LOGÍSTICA",
+      "SISTEMAS DE APOIO À DECISÃO",
+      "GESTÃO DE DADOS, INFORMAÇÃO E CONHECIMENTO",
+      "FUNDAMENTOS EM INTERAÇÃO HUMANO-COMPUTADOR",
+      "TENDÊNCIAS EM SISTEMAS DE INFORMAÇÃO",
+      "GOVERNANÇA E GESTÃO DE TECNOLOGIA DA INFORMAÇÃO",
+      "GESTÃO DE PORTFÓLIO DE PROJETOS DE TECNOLOGIA DA INFORMAÇÃO",
+      "INOVAÇÃO EM SI",
+      "GESTÃO DA PRODUÇÃO",
+      "ENGENHARIA DE REQUISITOS",
+      "INTRODUÇÃO À APRENDIZAGEM POR REFORÇO",
+      "PROGRAMAÇÃO COMPETITIVA",
+      "SEMINÁRIOS EM LINGUAGENS DE PROGRAMAÇÃO",
+      "PRINCÍPIOS DE INTELIGÊNCIA FINANCEIRA",
+      "ALGORITMOS DE APROXIMAÇÃO",
+      "GEOMETRIA COMPUTACIONAL",
+      "ORQUESTRAÇÃO DE INTELIGÊNCIAS NA ENGENHARIA DE SOFTWARE",
+      "ENGENHARIA DE SOFTWARE ASSISTIDA POR IA",
+      "INFORMÁTICA E CIÊNCIA DE DADOS EM SAÚDE",
+      "CONTABILIDADE DE CUSTOS E GERENCIAL",
+      "FINANÇAS DIGITAIS",
+      "LINGUA INGLESA INSTRUMENTAL 1",
+      "INTRODUÇÃO A LIBRAS"
+    ],
+    "componentes": [
+      {
+        "codigo": "CGA0001",
+        "nome": "GESTÃO DE PESSOAS E EQUIPES",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0037",
+        "nome": "REDES NEURAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0040",
+        "nome": "INTRODUÇÃO À APRENDIZAGEM PROFUNDA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0043",
+        "nome": "APLICAÇÕES DE APRENDIZAGEM DE MÁQUINA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0121",
+        "nome": "ÉTICA E ASPECTOS JURÍDICOS DA COMPUTAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0129",
+        "nome": "CRIATIVIDADE COMPUTACIONAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0152",
+        "nome": "VISUALIZAÇÃO DE DADOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0155",
+        "nome": "BANCOS DE DADOS NÃO-CONVENCIONAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0158",
+        "nome": "SEGURANÇA DE INFORMAÇÃO E SISTEMAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0161",
+        "nome": "TECNOLOGIA, DIVERSIDADE, EQUIDADE E INCLUSÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0162",
+        "nome": "ANÁLISE E ESPECIFICAÇÃO AVANÇADA DE REQUISITOS DE SISTEMAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0163",
+        "nome": "ARQUITETURA DE SISTEMAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0165",
+        "nome": "METODOLOGIAS DE GERENCIAMENTO DE PROJETO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0166",
+        "nome": "PLANEJAMENTO E GESTÃO DA QUALIDADE DE SOFTWARE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0167",
+        "nome": "PROGRAMAÇÃO COM NOVAS TECNOLOGIAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0168",
+        "nome": "FUNDAMENTOS DE TESTE DE SOFTWARE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0177",
+        "nome": "COMPUTAÇÃO EM NUVEM",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0185",
+        "nome": "TECNOLOGIAS PARA SUPORTE A LOGÍSTICA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0192",
+        "nome": "SISTEMAS DE APOIO À DECISÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0193",
+        "nome": "GESTÃO DE DADOS, INFORMAÇÃO E CONHECIMENTO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0194",
+        "nome": "FUNDAMENTOS EM INTERAÇÃO HUMANO-COMPUTADOR",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0195",
+        "nome": "TENDÊNCIAS EM SISTEMAS DE INFORMAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0196",
+        "nome": "GOVERNANÇA E GESTÃO DE TECNOLOGIA DA INFORMAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0197",
+        "nome": "GESTÃO DE PORTFÓLIO DE PROJETOS DE TECNOLOGIA DA INFORMAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0198",
+        "nome": "INOVAÇÃO EM SI",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0199",
+        "nome": "GESTÃO DA PRODUÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0201",
+        "nome": "ENGENHARIA DE REQUISITOS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0202",
+        "nome": "INTRODUÇÃO À APRENDIZAGEM POR REFORÇO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0206",
+        "nome": "PROGRAMAÇÃO COMPETITIVA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0227",
+        "nome": "SEMINÁRIOS EM LINGUAGENS DE PROGRAMAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0229",
+        "nome": "PRINCÍPIOS DE INTELIGÊNCIA FINANCEIRA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0232",
+        "nome": "ALGORITMOS DE APROXIMAÇÃO",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0233",
+        "nome": "GEOMETRIA COMPUTACIONAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0234",
+        "nome": "ORQUESTRAÇÃO DE INTELIGÊNCIAS NA ENGENHARIA DE SOFTWARE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0235",
+        "nome": "ENGENHARIA DE SOFTWARE ASSISTIDA POR IA",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0236",
+        "nome": "INFORMÁTICA E CIÊNCIA DE DADOS EM SAÚDE",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CT528",
+        "nome": "CONTABILIDADE DE CUSTOS E GERENCIAL",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "EC477",
+        "nome": "FINANÇAS DIGITAIS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "LE037",
+        "nome": "LINGUA INGLESA INSTRUMENTAL 1",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "LE716",
+        "nome": "INTRODUÇÃO A LIBRAS",
+        "natureza": "ELETIVO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": null
+      },
+      {
+        "codigo": "CIN0130",
+        "nome": "SISTEMAS DIGITAIS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 1
+      },
+      {
+        "codigo": "CIN0131",
+        "nome": "CONCEPCAO DE ARTEFATOS DIGITAIS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 1
+      },
+      {
+        "codigo": "CIN0132",
+        "nome": "MATEMÁTICA DISCRETA PARA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 1
+      },
+      {
+        "codigo": "CIN0133",
+        "nome": "INTRODUÇÃO À PROGRAMAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 120,
+        "periodo": 1
+      },
+      {
+        "codigo": "CIN0134",
+        "nome": "ARQUITETURA DE COMPUTADORES E SISTEMAS OPERACIONAIS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 2
+      },
+      {
+        "codigo": "CIN0135",
+        "nome": "ESTRUTURAS DE DADOS ORIENTADAS A OBJETOS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 2
+      },
+      {
+        "codigo": "CIN0136",
+        "nome": "DESENVOLVIMENTO DE SOFTWARE",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 120,
+        "periodo": 2
+      },
+      {
+        "codigo": "MA026",
+        "nome": "CALCULO DIFERENCIAL E INTEGRAL 1",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 2
+      },
+      {
+        "codigo": "CIN0137",
+        "nome": "BANCO DE DADOS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 3
+      },
+      {
+        "codigo": "CIN0138",
+        "nome": "ÁLGEBRA VETORIAL E LINEAR PARA COMPUTACÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 3
+      },
+      {
+        "codigo": "CIN0139",
+        "nome": "INTEGRAÇÃO E EVOLUÇÃO DE SISTEMAS DE INFORMAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 120,
+        "periodo": 3
+      },
+      {
+        "codigo": "CIN0140",
+        "nome": "ALGORITMOS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 3
+      },
+      {
+        "codigo": "CIN0141",
+        "nome": "LÓGICA PARA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 4
+      },
+      {
+        "codigo": "CIN0142",
+        "nome": "ESTATÍSTICA E PROBABILIDADE PARA COMPUTAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 4
+      },
+      {
+        "codigo": "CIN0143",
+        "nome": "INTRODUÇÃO A SISTEMAS DISTRIBUÍDOS E REDES DE COMPUTADORES",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 4
+      },
+      {
+        "codigo": "CIN0144",
+        "nome": "APRENDIZADO DE MÁQUINA E CIÊNCIA DE DADOS",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 120,
+        "periodo": 4
+      },
+      {
+        "codigo": "CGA0002",
+        "nome": "ADMINISTRAÇÃO CONTEMPORÂNEA",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 5
+      },
+      {
+        "codigo": "CIN0183",
+        "nome": "EMPREENDIMENTOS EM INFORMÁTICA",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 5
+      },
+      {
+        "codigo": "CIN0184",
+        "nome": "ASPECTOS SÓCIO-ECONÔMICOS DE SISTEMAS DE INFORMAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 5
+      },
+      {
+        "codigo": "CIN0186",
+        "nome": "GESTÃO DE PROCESSOS DE NEGÓCIO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 6
+      },
+      {
+        "codigo": "CIN0187",
+        "nome": "ARQUITETURA EMPRESARIAL",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 6
+      },
+      {
+        "codigo": "CIN0188",
+        "nome": "ESTÁGIO OBRIGATÓRIO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "ESTÁGIO",
+        "cargaHoraria": 75,
+        "periodo": 6
+      },
+      {
+        "codigo": "CIN0189",
+        "nome": "ANÁLISE E PROJETO DE SISTEMAS DE INFORMAÇÃO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 7
+      },
+      {
+        "codigo": "CIN0190",
+        "nome": "COMUNICAÇÃO TÉCNICA E CIENTÍFICA",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "DISCIPLINA",
+        "cargaHoraria": 60,
+        "periodo": 7
+      },
+      {
+        "codigo": "CIN0191",
+        "nome": "TRABALHO DE CONCLUSÃO DE CURSO",
+        "natureza": "OBRIGATÓRIO",
+        "tipo": "MÓDULO",
+        "cargaHoraria": 75,
+        "periodo": 8
+      }
+    ]
+  }
+}
