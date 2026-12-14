@@ -52,3 +52,16 @@ jobs:
       - name: Publicar
         id: deployment
         uses: actions/deploy-pages@v5
+      - name: Conferir o HTML publicado
+        env:
+          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          for tentativa in {1..12}; do
+            if curl -fsSL --max-time 10 "${SITE_URL}?build=${GITHUB_SHA}&tentativa=${tentativa}" -o "$RUNNER_TEMP/publicado.html" &&
+               cmp -s dist/index.html "$RUNNER_TEMP/publicado.html"; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::O HTML público não corresponde ao build do Vite. Confira se outro workflow publicou a raiz do repositório."
+          exit 1
