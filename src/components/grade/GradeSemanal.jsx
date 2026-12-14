@@ -6,14 +6,36 @@ import { Tooltip, TooltipContent, TooltipTrigger } from '../ui/tooltip.jsx';
 import { ComboboxSelect } from '../ui/combobox.jsx';
 import { DuckMascot } from '../shared/DuckMascot.jsx';
 import { exportarHorario } from '../../domain/grade/exportarHorario.js';
-import { CalendarDays, CalendarX, Download } from 'lucide-react';
+import { CalendarDays, CalendarX, Download, Link2 } from 'lucide-react';
+import { criarLinkGrade } from '../../domain/grade/linkGrade.js';
 
 const dias = [[2,'Segunda'],[3,'Terça'],[4,'Quarta'],[5,'Quinta'],[6,'Sexta'],[7,'Sábado'],[1,'Domingo']];
 const turnos = {M:[8,9,10,11], T:[12,13,14,15,16,17], N:[18,19,20,21]};
 const rotulos = {M:'Manhã', T:'Tarde', N:'Noite'};
 const horaTexto = hora => `${String(hora).padStart(2,'0')}:00`;
 
-export default function GradeSemanal({chosen, courseSchedule, bloqueados, setBloqueados, horariosBusca = [], setHorariosBusca = () => {}, cores = {}}) {
+function CompartilharGrade({ chosen, cores }) {
+  const [resultado, setResultado] = useState(null);
+  const link = chosen.length ? criarLinkGrade(globalThis.location?.href ?? 'http://localhost/', chosen, cores) : '';
+  async function copiar() {
+    try {
+      await navigator.clipboard.writeText(link);
+      setResultado({ link, copiado: true });
+    } catch {
+      setResultado({ link, copiado: false });
+    }
+  }
+  return <>
+    <Button type="button" disabled={!link} onClick={copiar}><Link2 aria-hidden="true" />Copiar link da grade</Button>
+    {link && resultado?.link === link && (resultado.copiado
+      ? <span role="status" className="note">Link copiado!</span>
+      : <label className="field tw-w-full">Copie o link manualmente
+          <input className="control" readOnly value={link} onFocus={e => e.target.select()} />
+        </label>)}
+  </>;
+}
+
+export default function GradeSemanal({chosen, courseSchedule, bloqueados, setBloqueados, horariosBusca = [], setHorariosBusca = () => {}, cores = {}, compartilhada = false}) {
   const [modo, setModo] = useState('visualizar');
   const [erroExportacao, setErroExportacao] = useState('');
   const [exportando, setExportando] = useState(false);
@@ -47,25 +69,26 @@ export default function GradeSemanal({chosen, courseSchedule, bloqueados, setBlo
   const blocos = blocosDoHorario(chosen, courseSchedule, horas);
 
   return <section className="panel schedule-panel">
-    <div className="step-label">Etapa 3 · Planejamento</div>
+    <div className="step-label">{compartilhada ? 'UFPE · 2027.1' : 'Etapa 3 · Planejamento'}</div>
     <div className={`sectionhead schedule-heading ${chosen.length > 0 && !semConflitos ? "has-conflict" : ""}`}>
       {!(chosen.length > 0 && !semConflitos) && <div className="schedule-heading-duck"><DuckMascot state={semConflitos ? "success" : "studying"} size={112} /></div>}
       <div className="schedule-heading-copy">
-        <h2>Minha grade semanal</h2>
+        <h2>{compartilhada ? 'Grade compartilhada' : 'Minha grade semanal'}</h2>
         {semConflitos && <div className="grade-clear-status" role="status"><span>Sua grade está sem conflitos de horário.</span></div>}
       </div>
       <ComboboxSelect className="schedule-turn-combobox" aria-label="Turno do calendário" value={ativo} onChange={setTurno} disabled={!turnosVisiveis.length} options={[["all", "Todos os turnos"], ...turnosVisiveis.map(t => [t, rotulos[t]])]} />
     </div>
     <div className="schedule-export tw-mt-4">
-      <div><h3>Salvar horário</h3><p className="note">Baixe o calendário como imagem ou PDF, ou salve as disciplinas escolhidas em JSON.</p></div>
+      <div><h3>Salvar horário e compartilhar</h3><p className="note">O link inclui as turmas selecionadas, inclusive as locais, e suas cores.</p></div>
       <div className="tw-flex tw-flex-wrap tw-gap-2">
+        <CompartilharGrade chosen={chosen} cores={cores} />
         <Button type="button" variant="outline" disabled={!chosen.length || exportando} onClick={() => salvar('png')}><Download aria-hidden="true" />PNG</Button>
         <Button type="button" variant="outline" disabled={!chosen.length || exportando} onClick={() => salvar('pdf')}><Download aria-hidden="true" />PDF</Button>
         <Button type="button" variant="outline" disabled={!chosen.length || exportando} onClick={() => salvar('json')}><Download aria-hidden="true" />JSON</Button>
       </div>
     </div>
     {erroExportacao && <p role="alert" className="tw-text-rose-700">{erroExportacao}</p>}
-    <div className="tw-mt-4 tw-grid tw-gap-3 sm:tw-grid-cols-2">
+    {!compartilhada && <div className="tw-mt-4 tw-grid tw-gap-3 sm:tw-grid-cols-2">
       <section className={`tw-rounded-xl tw-border tw-p-3 ${modo === 'buscar' ? 'tw-border-sky-300 tw-bg-sky-50' : 'tw-border-slate-200'}`}>
         <div className="tw-flex tw-flex-wrap tw-items-center tw-justify-between tw-gap-2">
           <h3 className="schedule-action-title"><CalendarDays aria-hidden="true" />Buscar por horários</h3>
@@ -88,12 +111,12 @@ export default function GradeSemanal({chosen, courseSchedule, bloqueados, setBlo
           {!!bloqueados.length && <Button type="button" variant="ghost" onClick={() => setBloqueados([])} className="tw-min-h-11 tw-text-xs tw-font-semibold tw-text-rose-800 tw-underline">Limpar exclusões</Button>}
         </div>
       </section>
-    </div>
+    </div>}
     {editando && <p id="instrucoes-horarios" className="tw-mt-4 tw-rounded-lg tw-bg-blue-50 tw-p-3 tw-text-sm tw-leading-relaxed tw-text-blue-900">
       {modo === 'buscar' ? 'Busca ativa: clique nas células para adicionar ou remover horários desejados.' : 'Exclusão ativa: clique nas células para bloquear ou liberar horários.'}
     </p>}
     <div className="scroll tw-mt-4" tabIndex={0} role="region" aria-label="Calendário semanal; role horizontalmente para ver todos os dias">
-      {!horas.length && <div className="schedule-empty empty-with-duck" role="status"><DuckMascot state="sleeping" size={112} /><div><h3>Sua grade ainda está vazia.</h3><p>Selecione uma disciplina para começar ou use as ações acima para marcar horários.</p></div></div>}
+      {!horas.length && !compartilhada && <div className="schedule-empty empty-with-duck" role="status"><DuckMascot state="sleeping" size={112} /><div><h3>Sua grade ainda está vazia.</h3><p>Selecione uma disciplina para começar ou use as ações acima para marcar horários.</p></div></div>}
       <div className="grid schedule-grid-dark" hidden={!horas.length} style={{gridTemplateColumns:`58px repeat(${diasVisiveis.length}, minmax(110px, 1fr))`, gridTemplateRows:`40px repeat(${horas.length}, 76px)`}}>
         <div className="corner" style={{gridColumn:1,gridRow:1}}>Hora</div>
         {diasVisiveis.map(([dia,nome],coluna) => <div className="day" key={dia} style={{gridColumn:coluna+2,gridRow:1}}>{nome}</div>)}
@@ -130,6 +153,6 @@ export default function GradeSemanal({chosen, courseSchedule, bloqueados, setBlo
         })}
       </div>
     </div>
-    <p className="note">Os horários são locais. Cores e marcações ficam salvas neste navegador.{!!bloqueados.length && ' Turmas sem horário informado ficam ocultas enquanto houver exclusões.'}</p>
+    {!compartilhada && <p className="note">Os horários são locais. Cores e marcações ficam salvas neste navegador.{!!bloqueados.length && ' Turmas sem horário informado ficam ocultas enquanto houver exclusões.'}</p>}
   </section>;
 }

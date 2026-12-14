@@ -1,7 +1,7 @@
 import Ppcs from "./components/ppc/Ppcs.jsx";
 import { armazenamento, validarBackup } from "./domain/storage/persistencia.js";
 import { criarClassificador, atualizarHistorico } from "./domain/curriculo/curriculo.js";
-import { aulasDoSigaa, statusDoHorario } from "./domain/grade/horarios.js";
+import { aulasDoSigaa, horarioLegivel, statusDoHorario } from "./domain/grade/horarios.js";
 import { filtrarHorario, validarHorariosExcluidos } from "./domain/grade/filtros.js";
 import eletivasLivres from "../data/eletivas_livres.json";
 import { verificarExpressao } from "./domain/curriculo/elegibilidade.js";
@@ -12,6 +12,8 @@ import { nomesVisiveisDoCurso, ofertaVisivelNoCurso } from "./domain/catalogo/of
 import { nomeExibido, normalizarNome } from "./domain/shared/nomes.js";
 import Historico from "./components/historico/Historico.jsx";
 import GradePage from "./components/grade/GradePage.jsx";
+import GradeSemanal from "./components/grade/GradeSemanal.jsx";
+import { lerLinkGrade } from "./domain/grade/linkGrade.js";
 import CatalogoGaleria from "./components/catalogo/CatalogoGaleria.jsx";
 import CadastroLocal from "./components/catalogo/CadastroLocal.jsx";
 import { validarDisciplinasLocais } from "./domain/catalogo/disciplinasLocais.js";
@@ -334,4 +336,31 @@ function App() {
     <SiteFooter />
   </div>;
 }
-createRoot(document.getElementById("root")).render(<App />);
+const catalogoPorId = new Map(baseCourses.map(t => [t.id, t]));
+
+function Planejador() {
+  const [hash, setHash] = useState(() => window.location.hash);
+  useEffect(() => {
+    const atualizar = () => setHash(window.location.hash);
+    window.addEventListener('hashchange', atualizar);
+    return () => window.removeEventListener('hashchange', atualizar);
+  }, []);
+  const grade = lerLinkGrade(hash, catalogoPorId);
+  if (!grade) return <App />;
+  return <main className="tw-mx-auto tw-max-w-6xl tw-space-y-4 tw-p-4">
+    <a className="btn" href="#grade">Abrir minha grade</a>
+    {grade.invalido ? <p role="alert">Link inválido ou turma indisponível. Peça um novo link da grade.</p> : <>
+      <GradeSemanal key={hash} compartilhada chosen={grade.turmas} cores={grade.cores} bloqueados={[]}
+        courseSchedule={new Map(grade.turmas.map(t => [t.id, parse(t.slot)]))} />
+      <section className="panel">
+        <h2>Turmas compartilhadas</h2>
+        <p className="note">Esta visualização não altera a sua grade.</p>
+        {grade.turmas.map(t => <div key={t.id} className="tw-mt-3">
+          <strong>{nomeExibido(t.name)} · Turma {t.turma}</strong>
+          <p>{horarioLegivel(t.slot)} · {t.teacher || 'Professor a definir'}</p>
+        </div>)}
+      </section>
+    </>}
+  </main>;
+}
+createRoot(document.getElementById("root")).render(<Planejador />);
